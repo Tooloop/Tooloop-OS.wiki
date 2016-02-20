@@ -1,1 +1,1 @@
-Welcome to the Tooloop-OS wiki!
+[[images/tooloop-header.jpg]]
