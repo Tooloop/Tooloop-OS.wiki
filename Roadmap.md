@@ -19,3 +19,4 @@ Tooloop OS Config Daemon and Tooloop Net Manager
 - Avahi?
 - Check whether we can use stuff from Steam OS. E.g. Xcompmgr
 - Kernal flags? SSD optimization? (check the [PC Engine dudes](https://github.com/ssinyagin/pcengines-apu-debian-cd))
+- Asset sync accross groups of Tooloop Boxes (rsync? Bittorrent?)
