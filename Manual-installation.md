@@ -1,6 +1,6 @@
 # Debian installer
 
-Download and use *Debian Jessie netinst*.
+Download and use [Debian Jessie netinst for amd64](https://www.debian.org/distrib/netinst).
 
 When asked, set up 4 partitions:
 
@@ -75,17 +75,17 @@ Content:
 
 Copy these files
 
-| File / folder    | Location                    |
-|:-----------------|:----------------------------|
-| Openbox config   | ~/.config/openbox/rc.xml    |
-| Right-click menu | ~/.config/openbox/menu.xml  |
-| Autostart        | ~/.config/openbox/autostart |
-| Theme            | /usr/share/themes/Tooloop/  |
-| Icons            | ~/.config/icons/*           |
-|                  | ~/.profile                  |
-|                  | ~/.bashrc                   |
+| Description        | File / folder             | Location                    |
+|:-------------------|:--------------------------|:----------------------------|
+| Openbox config     | files/Openbox config/     | ~/.config/openbox/rc.xml    |
+| Right-click menu   | files/Openbox config/     | ~/.config/openbox/menu.xml  |
+| Autostart          | files/Openbox config/     | ~/.config/openbox/autostart |
+| Theme              | files/Openbox theme/      | /usr/share/themes/Tooloop/  |
+| Icons              | files/Menu icons/         | ~/.config/icons/*           |
+| Environment config | files/Environment config/ | ~/.profile                  |
+| Bash config        | files/Environment config/ | ~/.bashrc                   |
 
-For easier access use the GUI tools: `obconf` and `obmenu`.
+For easy customization of Openbox stuff use the GUI tools: `obconf` and `obmenu`.
 
 **TODO** check proper way for aliases so they are available for
 * tooloop user local
