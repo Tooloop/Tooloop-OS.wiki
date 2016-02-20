@@ -1,0 +1,7 @@
+- Clever mounting of internal and external drive (external SATA or CFAST)
+- Watchdog for the application
+- Check this guide for some different methods (especially security)
+- make an Installer using [Simple-CDD](Simple-CDD).
+- Avahi?
+- Check whether we can use stuff from Steam OS. E.g. Xcompmgr
+- Kernal flags? SSD optimization? (check the [PC Engine dudes](https://github.com/ssinyagin/pcengines-apu-debian-cd))
