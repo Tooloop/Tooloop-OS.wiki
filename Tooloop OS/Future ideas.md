@@ -1,12 +1,10 @@
-<!-- --- title: Future ideas worth considering -->
-
 - Clever mounting of internal and external drive (external SATA or CFAST)
 - Watchdog for the application
-- Check this guide for some different methods (especially security)
-- Avahi?
+- Check [this guide](http://thepcspy.com/read/building-a-kiosk-computer-ubuntu-1404-chrome/) for some different methods (especially security)
+- [Avahi](http://www.avahi.org/)
 - Check whether we can use stuff from Steam OS. E.g. Xcompmgr
 - Kernal flags? SSD optimization? (check the [PC Engine dudes](https://github.com/ssinyagin/pcengines-apu-debian-cd))
-- Asset sync accross groups of Tooloop Boxes (rsync? Bittorrent?)
+- Asset sync accross groups of Tooloop Boxes ([rsync](https://rsync.samba.org/)? [Sync](https://www.getsync.com)?)
 - Disable ACPI in Kernel parameters?
 - Make the config tool the autostart app by default and include a “First steps” dialog so the user is guided through first configuration.
 - Maybe a simple markdown file as first steps greeter as long as there’s no config tool
