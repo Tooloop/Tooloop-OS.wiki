@@ -1,7 +1,4 @@
-# Getting started
-
-
-## Change default passwords
+# Change default passwords
 
 root  
 tooloop  
@@ -11,13 +8,13 @@ how to
 ```
 
 
-## Configure network
+# Configure network
 
 ```
 how to
 ```
 
-## Install graphics drivers
+# Install graphics drivers
 
 ```
 how to ATI
@@ -27,7 +24,7 @@ how to ATI
 how to Nvidia
 ```
 
-## Install your application
+# Install your application
 
 - install it
 - put it in Openbox autostart file

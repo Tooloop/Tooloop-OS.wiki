@@ -1,7 +1,5 @@
-# How to
+# SSH
 
-## SSH
+# VNC
 
-## VNC
-
-## Blank the screen
+# Blank the screen

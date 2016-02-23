@@ -1,5 +1,3 @@
-# Manual installation
-
 This guide describes step by step what the automatic installer does for you.  
 If you want to fiddle with the setup or simply are curious about what happens under the hood, this is a good starting point.  
 After doing all these steps in sequence, you will end up with the same system as if installed from an ISO.

@@ -1,4 +1,4 @@
-# Future ideas worth considering
+<!-- --- title: Future ideas worth considering -->
 
 - Clever mounting of internal and external drive (external SATA or CFAST)
 - Watchdog for the application

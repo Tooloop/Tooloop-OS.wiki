@@ -1,6 +1,4 @@
-# Overview
-
-## What packages are installed?
+# What packages are installed?
 
 These are the packages, that come with a default *Tooloop OS* installation.  
 However, it’s a Debian system so if you need additional stuff, it’s probably one `apt-get install` away.
@@ -32,23 +30,23 @@ However, it’s a Debian system so if you need additional stuff, it’s probably
 | obmenu  | Openbox menu configurator |
 
 
-## Shortcuts / aliases
+# Shortcuts / aliases
 
 various system aliases
 
 
-## Remote access and monitoring
+# Remote access and monitoring
 
 - VNC
 - SSH
 
 
-## Assets volume
+# Assets volume
 
 - Volume mounted at `/assets`
 - Shared in the network
 
 
-## Configuration utilities
+# Configuration utilities
 
-The plan is to add two implement two config utilities that will enable you to configure *Tooloop Boxes* remotely, using a web interface. [Here is the concept doc for these](https://github.com/vollstock/Tooloop-OS/wiki/Configuration-utilities).
+The plan is to add two implement two config utilities that will enable you to configure *Tooloop Boxes* remotely, using a web interface. [Here is the concept doc for these](onfiguration-utilities).

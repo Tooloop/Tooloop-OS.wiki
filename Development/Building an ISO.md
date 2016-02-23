@@ -1,12 +1,10 @@
-# Building an ISO
-
 The Tooloop OS repository is a set of configuration files for [simple-cdd](#),
 which is used to create a customized Debian installation ISO. In order to use it,
 you need to have a running (Debian?) Linux machine that can run simple-cdd and
 therefor build the ISO from the repository.
 
 
-## Building
+# Building
 
 1. On the build machine, install simple-cdd  and Git
         apt-get install simple-cdd git
@@ -17,7 +15,7 @@ therefor build the ISO from the repository.
 
 
 
-## Customizing
+# Customizing
 
 - simple-cdd profile
 - openbox

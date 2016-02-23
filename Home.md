@@ -1,3 +1,3 @@
-[[images/tooloop-header.jpg]]
+<!-- --- title: Tooloop OS -->
 
-# Tooloop OS
+[[images/tooloop-header.jpg]]
