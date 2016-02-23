@@ -1,5 +1,5 @@
 - Tooloop OS
-  - [Overview]((https://github.com/vollstock/Tooloop-OS/wiki/overview)
+  - [Overview](overview)
   - [FAQ](https://github.com/vollstock/Tooloop-OS/wiki/faq)
   - [Roadmap](https://github.com/vollstock/Tooloop-OS/wiki/roadmap)
   - [Future ideas](https://github.com/vollstock/Tooloop-OS/wiki/future-ideas)
