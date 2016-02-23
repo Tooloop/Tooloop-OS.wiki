@@ -1,15 +1,3 @@
-**0.9**  
-Make the system ready
-
-**1.0**  
-Create a Simple-CDD package and a default ISO
-
-Get Graphics card installation (including hardware accelerated video)
-
-**2.0**  
-Tooloop OS Config Daemon and Tooloop Net Manager
-
-
 # Future ideas worth considering
 
 - Clever mounting of internal and external drive (external SATA or CFAST)

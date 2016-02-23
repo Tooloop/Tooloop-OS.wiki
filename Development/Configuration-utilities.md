@@ -1,4 +1,8 @@
-# Tooloop OS Config Tool
+# Configuration utilities
+
+*– This is a conecept document, nothing here is implemented –*
+
+## Tooloop OS Config Tool
 
 Software/Daemon on each Tooloop Box/OS to configure the player and system.
 
@@ -24,7 +28,7 @@ Software/Daemon on each Tooloop Box/OS to configure the player and system.
 
 
 
-# Tooloop Management Server
+## Tooloop Management Server
 
 Software on a standard, lightweight LAMP server to configure multiple Tooloop Player using its network API.
 
