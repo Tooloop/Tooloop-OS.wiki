@@ -4,9 +4,9 @@
 
 Software/Daemon on each Tooloop Box/OS to configure the player and system.
 
-[[../images/concept_settings_system.png]]
+[[images/concept_settings_system.png]]
 
-[[../images/concept_settings_network.png]]
+[[images/concept_settings_network.png]]
 
 **Features**
 
