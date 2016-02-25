@@ -6,7 +6,7 @@ Software/Daemon on each Tooloop Box/OS to configure the player and system.
 
 [[https://github.com/vollstock/Tooloop-OS/wiki/images/concept_settings_system.png]]
 
-[[https://github.com/vollstock/Tooloop-OS/wiki/images/concept_settings_system.png]]
+[[https://github.com/vollstock/Tooloop-OS/wiki/images/concept_settings_network.png]]
 
 **Features**
 
