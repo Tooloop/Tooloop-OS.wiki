@@ -1,3 +1,13 @@
+**Contents**  
+<!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
+
+- [Change default passwords](#change-default-passwords)
+- [Configure network](#configure-network)
+- [Install graphics drivers](#install-graphics-drivers)
+- [Install your application](#install-your-application)
+
+<!-- /TOC -->
+
 # Change default passwords
 
 root  

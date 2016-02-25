@@ -4,8 +4,13 @@
 
 Software/Daemon on each Tooloop Box/OS to configure the player and system.
 
-- Lightweight web server ([Mongoose?](https://github.com/cesanta/mongoose))
-- Web interface for direct control of the unit
+[[images/concept_settings_system.png]]  
+[[images/concept_settings_network.png]]
+
+**Features**
+
+- Web interface for control of the unit through a browser over the network ([Mongoose?](https://github.com/cesanta/mongoose))
+- Simple [wrapper app](https://wiki.gnome.org/Projects/WebKitGtk/ProgrammingGuide/Tutorial) so we can use that same website as a local settings app
 - Network API to be controlled by a Tooloop Management Server
 - Configuration options
   - Change root password
@@ -16,7 +21,7 @@ Software/Daemon on each Tooloop Box/OS to configure the player and system.
   - Zero-configuration networking (Avahi)
   - Shutdown, reset
   - Choose autostart programs (and open box config for it)
-- Control Plug-ins
+- Control Plug-ins (?)
   - ATI CCC
   - Nvidia settings
   - Your custom application, e.g.

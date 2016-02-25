@@ -4,7 +4,7 @@
   - [Roadmap](roadmap)
   - [Future ideas](future-ideas)
 - Usage
-  - [Hardware requirements](hardware)
+  - [Hardware requirements](hardware-requirements)
   - [Installation](installation)
   - [Getting started](getting-started)
   - [How to](how-to)
@@ -13,4 +13,3 @@
   - [Manual installation](manual-installation)
   - [Building a (custom) installation ISO](building-an-iso)
   - [Configuration utilities](configuration-utilities)
-

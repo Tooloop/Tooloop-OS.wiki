@@ -2,6 +2,27 @@ This guide describes step by step what the automatic installer does for you.
 If you want to fiddle with the setup or simply are curious about what happens under the hood, this is a good starting point.  
 After doing all these steps in sequence, you will end up with the same system as if installed from an ISO.
 
+**Contents**
+<!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
+
+- [Debian installer](#debian-installer)
+- [Post install](#post-install)
+	- [Enable non-free and contrib packages**](#enable-non-free-and-contrib-packages)
+	- [Silent boot](#silent-boot)
+	- [Auto login](#auto-login)
+	- [Make the assets partition readable for the tooloop user](#make-the-assets-partition-readable-for-the-tooloop-user)
+	- [Install additional Packages](#install-additional-packages)
+	- [Openbox and session](#openbox-and-session)
+	- [Allow shutdown commands for everyone](#allow-shutdown-commands-for-everyone)
+	- [Disable screen saver](#disable-screen-saver)
+	- [Graphics driver](#graphics-driver)
+		- [AMD Radeon](#amd-radeon)
+		- [Nvidia](#nvidia)
+- [Merge this in](#merge-this-in)
+
+<!-- /TOC -->
+
+
 # Debian installer
 
 Download and use [Debian Jessie netinst for amd64](https://www.debian.org/distrib/netinst).
@@ -19,7 +40,7 @@ In *Software selection* (tasksel) deselect everything.
 # Post install
 
 
-## Enable non-free and contrib packages
+## Enable non-free and contrib packages**
 
 In `/etc/apt/sources.list` add to each line
 
@@ -36,7 +57,7 @@ Update the apt cache
     apt update
 
 
-# Silent boot
+## Silent boot
 
 Change the GRUB config file `/etc/default/grub`
 
@@ -53,7 +74,7 @@ Afterwards call:
 This will make sure, that the GRUB menu never shows. Also all GRUB messages are printed to tty12, so we don't get to see them in tty1.
 
 
-# Auto login
+## Auto login
 
     mkdir /etc/systemd/system/getty\@tty1.service.d
     nano /etc/systemd/system/getty\@tty1.service.d/autologin.conf
@@ -65,17 +86,17 @@ Content:
     ExecStart=/sbin/agetty --autologin "tooloop" %I
 
 
-# Make the assets partition readable for the tooloop user
+## Make the assets partition readable for the tooloop user
 
     chown tooloop:tooloop /assets/
 
 
-# Install additional Packages
+## Install additional Packages
 
     apt-get update && apt-get install --no-install-recommends ssh sudo xorg x11-xserver-utils openbox obmenu obconf compton hsetroot x11vnc pulseaudio unclutter git unzip make gcc
 
 
-# Openbox and session
+## Openbox and session
 
 Copy these files
 
@@ -97,7 +118,7 @@ For easy customization of Openbox stuff use the GUI tools: `obconf` and `obmenu`
 * su
 
 
-# Allow shutdown commands for everyone
+## Allow shutdown commands for everyone
 
 Edit the file `/etc/sudoers` to allow the normal user to shutdown and restart.
 
@@ -118,7 +139,7 @@ Now you can simply add execute commands to the menu calling one of these calls
     sudo reboot
 
 
-# Disable screen saver
+## Disable screen saver
 
 Put this in ~/.config/openbox/autostart
 
@@ -142,9 +163,9 @@ We can always turn the screen on and with these commands:
     # xset dpms force on will implicitly enable DPMS features, we hence turn it back off at the same time
 
 
-# Graphics driver
+## Graphics driver
 
-## AMD Radeon
+### AMD Radeon
 
 Download the driver, and unzip it
 
@@ -162,10 +183,14 @@ Create initial xorg config using it
     aticonfig --initial
 
 
+### Nvidia
+
+
+
 ---------------------------------------------------------------------
 
 
-# Merge this to the other file
+# Merge this in
 
 **Compton**
 
