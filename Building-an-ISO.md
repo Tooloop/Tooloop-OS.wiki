@@ -31,6 +31,7 @@ Build the ISO
     cd ~/tooloop-os
     build-simple-cdd --profiles tooloop
 
+If everything goes well, after some minutes, you're going to have a ready ISO in `~/tooloop-os/images`.
 
 
 # Customizing
