@@ -2,7 +2,9 @@
 - Watchdog for the application
 - Check [this guide](http://thepcspy.com/read/building-a-kiosk-computer-ubuntu-1404-chrome/) for some different methods (especially security)
 - [Avahi](http://www.avahi.org/)
-- Check whether we can use stuff from Steam OS. E.g. Xcompmgr
+- Check whether we can use stuff from [Steam OS](http://steamcommunity.com/groups/steamuniverse/discussions/1/648814395741989999/)
+  - Xcompmgr
+  - factory reset from recovery partition
 - Kernal flags? SSD optimization? (check the [PC Engine dudes](https://github.com/ssinyagin/pcengines-apu-debian-cd))
 - Asset sync accross groups of Tooloop Boxes ([rsync](https://rsync.samba.org/)? [Sync](https://www.getsync.com)?)
 - Disable ACPI in Kernel parameters?

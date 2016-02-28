@@ -6,19 +6,22 @@ After doing all these steps in sequence, you will end up with the same system as
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
 
 - [Debian installer](#debian-installer)
+- [Install additional Packages](#install-additional-packages)
 - [Post install](#post-install)
-	- [Enable non-free and contrib packages**](#enable-non-free-and-contrib-packages)
-	- [Silent boot](#silent-boot)
+	- [Add tooloop to sudo group](#add-tooloop-to-sudo-group)
+	- [Allow shutdown commands for everyone](#allow-shutdown-commands-for-everyone)
 	- [Auto login](#auto-login)
 	- [Make the assets partition readable for the tooloop user](#make-the-assets-partition-readable-for-the-tooloop-user)
-	- [Install additional Packages](#install-additional-packages)
-	- [Openbox and session](#openbox-and-session)
-	- [Allow shutdown commands for everyone](#allow-shutdown-commands-for-everyone)
-	- [Disable screen saver](#disable-screen-saver)
+	- [Silent boot](#silent-boot)
+	- [Enable non-free and contrib packages](#enable-non-free-and-contrib-packages)
+	- [Openbox and session configuration](#openbox-and-session-configuration)
+- [To Do](#to-do)
 	- [Graphics driver](#graphics-driver)
 		- [AMD Radeon](#amd-radeon)
 		- [Nvidia](#nvidia)
-- [Merge this in](#merge-this-in)
+		- [Intel](#intel)
+	- [Compton](#compton)
+	- [x11vnc](#x11vnc)
 
 <!-- /TOC -->
 
@@ -37,96 +40,29 @@ When asked, set up 4 partitions:
 In *Software selection* (tasksel) deselect everything.
 
 
+# Install additional Packages
+
+apt-get update && apt-get install --no-install-recommends ssh sudo xorg x11-xserver-utils openbox obmenu obconf compton x11vnc pulseaudio unclutter git unzip make gcc
+
+
+
 # Post install
 
+Do everything as root
 
-## Enable non-free and contrib packages**
+    su
 
-In `/etc/apt/sources.list` add to each line
+## Add tooloop to sudo group
 
-    <... jessie main> contrib non-free
-
-Also add backports
-
-    # jessie backports
-    deb http://ftp.de.debian.org/debian/ jessie-backports main contrib non-free
-    deb-src http://ftp.de.debian.org/debian/ jessie-backports main contrib non-free
-
-Update the apt cache
-
-    apt update
-
-
-## Silent boot
-
-Change the GRUB config file `/etc/default/grub`
-
-    GRUB_DEFAULT=0
-    GRUB_TIMEOUT=0
-    GRUB_DISTRIBUTOR=`lsb_release -i -s 2> /dev/null || echo Debian`
-    GRUB_CMDLINE_LINUX_DEFAULT="quiet"
-    GRUB_CMDLINE_LINUX="console=tty12"
-
-Afterwards call:
-
-    update-grub2
-
-This will make sure, that the GRUB menu never shows. Also all GRUB messages are printed to tty12, so we don't get to see them in tty1.
-
-
-## Auto login
-
-    mkdir /etc/systemd/system/getty\@tty1.service.d
-    nano /etc/systemd/system/getty\@tty1.service.d/autologin.conf
-
-Content:
-
-    [Service]
-    ExecStart=
-    ExecStart=/sbin/agetty --autologin "tooloop" %I
-
-
-## Make the assets partition readable for the tooloop user
-
-    chown tooloop:tooloop /assets/
-
-
-## Install additional Packages
-
-    apt-get update && apt-get install --no-install-recommends ssh sudo xorg x11-xserver-utils openbox obmenu obconf compton hsetroot x11vnc pulseaudio unclutter git unzip make gcc
-
-
-## Openbox and session
-
-Copy these files
-
-| Description        | File / folder             | Location                    |
-|:-------------------|:--------------------------|:----------------------------|
-| Openbox config     | files/Openbox config/     | ~/.config/openbox/rc.xml    |
-| Right-click menu   | files/Openbox config/     | ~/.config/openbox/menu.xml  |
-| Autostart          | files/Openbox config/     | ~/.config/openbox/autostart |
-| Theme              | files/Openbox theme/      | /usr/share/themes/Tooloop/  |
-| Icons              | files/Menu icons/         | ~/.config/icons/*           |
-| Environment config | files/Environment config/ | ~/.profile                  |
-| Bash config        | files/Environment config/ | ~/.bashrc                   |
-
-For easy customization of Openbox stuff use the GUI tools: `obconf` and `obmenu`.
-
-**TODO** check proper way for aliases so they are available for
-* tooloop user local
-* tooloop user via ssh
-* su
-
+    adduser tooloop sudo
 
 ## Allow shutdown commands for everyone
 
-Edit the file `/etc/sudoers` to allow the normal user to shutdown and restart.
-
-    nano /etc/sudoers
-
-Add this line to the very end of the file so it doesn't get overwritten by other rules
-
-    tooloop     ALL=(ALL) NOPASSWD: /sbin/poweroff, /sbin/reboot, /sbin/shutdown
+```
+cat /etc/sudoers.d/tooloop-shutdown <<EOF
+tooloop     ALL=(ALL) NOPASSWD: /sbin/poweroff, /sbin/reboot, /sbin/shutdown
+EOF
+```
 
 Now you can simply add execute commands to the menu calling one of these calls
 
@@ -138,30 +74,66 @@ Now you can simply add execute commands to the menu calling one of these calls
     sudo poweroff
     sudo reboot
 
+## Auto login
 
-## Disable screen saver
+```
+mkdir /etc/systemd/system/getty\@tty1.service.d
+cat /etc/systemd/system/getty\@tty1.service.d/autologin.conf <<'EOF'
+[Service]
+ExecStart=
+ExecStart=/sbin/agetty --autologin "tooloop" %I
+EOF
+```
 
-Put this in ~/.config/openbox/autostart
+## Make the /assets partition readable for the tooloop user
 
-    # turn screen saver off
-    xset s 0
-    xset s blank
-    xset s off
+    chown tooloop:tooloop /assets/
 
-    # disable DPMS (Energy Star) features
-    xset dpms 0 0 0
-    xset -dpms
+## Silent boot
 
-    # disable bell
-    xset b off
+```
+augtool<<EOF
+set /files/ets/default/grub/GRUB_DEFAULT 0
+set /files/ets/default/grub/GRUB_TIMEOUT 0
+set /files/ets/default/grub/GRUB_DISTRIBUTOR "lsb_release -i -s 2> /dev/null || echo Debian"
+set /files/ets/default/grub/GRUB_CMDLINE_LINUX_DEFAULT quiet
+set /files/ets/default/grub/GRUB_CMDLINE_LINUX "console=tty12"
+save
+EOF
+```
+Update GRUB2
 
-We can always turn the screen on and with these commands:
+    update-grub2
 
-    xset dpms force off
-    xset dpms force standby
-    xset dpms force on && xset -dpms
-    # xset dpms force on will implicitly enable DPMS features, we hence turn it back off at the same time
+## Enable non-free and contrib packages
 
+```
+augtool<<EOF
+setm /files/etc/apt/sources.list/*/ component "main contrib non-free"
+EOF
+```
+
+## Openbox and session configuration
+
+Get the config files from GitHub
+
+    git clone https://github.com/vollstock/Tooloop-OS.git
+
+Copy these files
+
+| File / folder              | Location                      |
+|:---------------------------|:------------------------------|
+| files/openbox-config/*     | /home/tooloop/.config/openbox |
+| files/openbox-theme/*      | /usr/share/themes             |
+| files/openbox-menu-icons/* | /home/tooloop/.config/icons/* |
+| files/bash-config/bashrc   | /home/tooloop/.bashrc         |
+
+
+
+---------------------------------------------------------------------
+
+
+# To Do
 
 ## Graphics driver
 
@@ -185,14 +157,10 @@ Create initial xorg config using it
 
 ### Nvidia
 
+### Intel
 
 
----------------------------------------------------------------------
-
-
-# Merge this in
-
-**Compton**
+## Compton
 
 Start it with these options in the Openbox autostart file to have vsync enabled (also for fullscreen video)
 
@@ -203,31 +171,10 @@ Start it with these options in the Openbox autostart file to have vsync enabled 
 
 GLX backend is needed for the used vsync option. The last parameters (`--refresh-rate 60 --glx-no-stencil --glx-no-rebind-pixmap`), however work but are to be examined in terms of performance.
 
-**Desktop background**
 
-Add this line to to the Openbox autostart file
-
-    # set black background
-    hsetroot -solid '#000000' &
-
-**x11vnc**
+## x11vnc
 
 Follow [this guide](https://www.debian-administration.org/article/135/Remotely_administering_machines_graphically_with_VNC) for configuration and put it in the Openbox autostart file
 
     # start VNC server
     x11vnc -shared -forever &
-
-
-
-**Auto start Openbox**
-
-Edit or create a `.bash_profile`
-
-    nano .bash_profile
-
-Add this line
-
-    # make every GUI tool appear on display 0, even from SSH export DISPLAY=:0
-
-    #[[ $fgconsole 2>/dev/null) == 1 ]] && exec startx -- vtl &> /dev/null
-    startx

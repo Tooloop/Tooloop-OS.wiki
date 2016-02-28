@@ -22,7 +22,6 @@ However, it’s a Debian system so if you need additional stuff, it’s probably
 | [Xorg](http://www.x.org/wiki/)                                      | X window system                          |
 | [Openbox](http://openbox.org/wiki/Main_Page)                        | lightweight, configurable window manager |
 | [Compton](https://github.com/chjj/compton)                          | OpenGL based compositor to enable vsync  |
-| hsetroot                                                            | set the X background                     |
 | OpenSSH                                                             | Remote access (command line)             |
 | [x11vnc](http://www.karlrunge.com/x11vnc/)                          | Remote access (visual)                   |
 | [PulseAudio](https://www.freedesktop.org/wiki/Software/PulseAudio/) | Linux sound system                       |
@@ -31,25 +30,27 @@ However, it’s a Debian system so if you need additional stuff, it’s probably
 
 **Helper tools**
 
-| Package | Description               |
-|:--------|:--------------------------|
-| git     | Git client                |
-| unzip   |                           |
-| make    |                           |
-| gcc     | gcc compiler              |
-| obconf  | Openbox configuration GUI |
-| obmenu  | Openbox menu configurator |
+| Package           | Description                       |
+|:------------------|:----------------------------------|
+| x11-xserver-utils | X11 utilities                     |
+| git               | Git client                        |
+| unzip             | De-archiver for .zip files        |
+| make              | Utility for directing compilation |
+| gcc               | GNU C compiler                    |
+| obconf            | Openbox configuration GUI         |
+| obmenu            | Openbox menu configurator         |
+| Augeas            | Configuration editing tool        |
 
 
 # Shortcuts / aliases
 
-various system aliases
+To Do
 
 
 # Remote access and monitoring
 
-- VNC
 - SSH
+- VNC
 
 
 # Assets volume

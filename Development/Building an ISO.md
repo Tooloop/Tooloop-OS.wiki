@@ -6,16 +6,39 @@ therefor build the ISO from the repository.
 
 # Building
 
-1. On the build machine, install simple-cdd  and Git
-        apt-get install simple-cdd git
-2. Clone the repository to somewhere on your hard drive
-        git clone https://github.com/vollstock/Tooloop-OS.git
-3. Run the installer
-        build-simple-cdd --conf tooloop
+Set up a build machine with [Debian Net Installer](https://www.debian.org/distrib/) (I use a virtual machine).  
+On the build machine, install simple-cdd  and Git
+
+As root
+
+        apt-get install xorriso simple-cdd git
+
+Clone the repository to somewhere on your hard drive.  
+As user
+
+    mkdir ~/tooloop-os
+    git clone https://github.com/vollstock/Tooloop-OS.git ~/tooloop-os
+
+Check the fastest Debian mirror (optional).  
+As root
+
+    netselect-apt
+
+Whatever the outcome, put that value in `profiles/tooloop.conf`.
+
+Build the ISO
+
+    cd ~/tooloop-os
+    build-simple-cdd --profiles tooloop
 
 
 
 # Customizing
 
-- simple-cdd profile
-- openbox
+## Installer
+
+https://wiki.debian.org/Simple-CDD/Howto
+
+## Openbox
+
+http://openbox.org/wiki/Help:Configuration
