@@ -2,4 +2,4 @@
 
 The goal is to provide ISOs ready for you to install. In this early stage however, I'm still researching and defining all components and how the overall system should work. What features I would want from it and could use in the future.
 
-If you're brave or curious, and want to check it out, please follow the [manual steps](manual-installation).
+If you're brave or curious, and want to check it out, please follow the [manual steps](https://github.com/vollstock/Tooloop-OS/wiki/Manual-installation) or [build your own ISO](https://github.com/vollstock/Tooloop-OS/wiki/Buildding-an-ISO).
