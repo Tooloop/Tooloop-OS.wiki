@@ -10,3 +10,5 @@
 - Disable ACPI in Kernel parameters?
 - Make the config tool the autostart app by default and include a “First steps” dialog so the user is guided through first configuration.
 - Maybe a simple markdown file as first steps greeter as long as there’s no config tool
+- How to call aliases in one SSH call like `ssh tooloop@tooloop-box tooloop-display-blink`?
+- Is .bashrc really the right place for `startx`? It's somewhat annoying using SSH.

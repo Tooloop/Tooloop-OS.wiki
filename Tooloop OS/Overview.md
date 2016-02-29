@@ -2,11 +2,11 @@
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
 
 - [What packages are installed?](#what-packages-are-installed)
-- [Shortcuts / aliases](#shortcuts-aliases)
-- [Remote access and monitoring](#remote-access-and-monitoring)
 - [Assets volume](#assets-volume)
-- [Configuration utilities](#configuration-utilities)
+- [Configuration](#configuration)
+- [Remote access and monitoring](#remote-access-and-monitoring)
 
+<!-- /TOC -->
 
 
 # What packages are installed?
@@ -30,27 +30,16 @@ However, it’s a Debian system so if you need additional stuff, it’s probably
 
 **Helper tools**
 
-| Package           | Description                       |
-|:------------------|:----------------------------------|
-| x11-xserver-utils | X11 utilities                     |
-| git               | Git client                        |
-| unzip             | De-archiver for .zip files        |
-| make              | Utility for directing compilation |
-| gcc               | GNU C compiler                    |
-| obconf            | Openbox configuration GUI         |
-| obmenu            | Openbox menu configurator         |
-| Augeas            | Configuration editing tool        |
-
-
-# Shortcuts / aliases
-
-To Do
-
-
-# Remote access and monitoring
-
-- SSH
-- VNC
+| Package                      | Description                       |
+|:-----------------------------|:----------------------------------|
+| x11-xserver-utils            | X11 utilities                     |
+| git                          | Git client                        |
+| unzip                        | De-archiver for .zip files        |
+| make                         | Utility for directing compilation |
+| gcc                          | GNU C compiler                    |
+| obconf                       | Openbox configuration GUI         |
+| obmenu                       | Openbox menu configurator         |
+| [Augeas](http://augeas.net/) | Configuration editing tool        |
 
 
 # Assets volume
@@ -59,6 +48,14 @@ To Do
 - Shared in the network
 
 
-# Configuration utilities
+# Configuration
 
 The plan is to add two implement two config utilities that will enable you to configure *Tooloop Boxes* remotely, using a web interface. [Here is the concept doc for these](onfiguration-utilities).
+
+For now, please follow these [manual steps to get started](getting-started).
+
+
+# Remote access and monitoring
+
+- SSH
+- VNC
