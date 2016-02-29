@@ -1,3 +1,4 @@
+- Share assets folder in the network.
 - Clever mounting of internal and external drive (external SATA or CFAST)
 - Watchdog for the application
 - Check [this guide](http://thepcspy.com/read/building-a-kiosk-computer-ubuntu-1404-chrome/) for some different methods (especially security)

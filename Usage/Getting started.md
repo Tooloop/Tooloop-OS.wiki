@@ -45,8 +45,10 @@ how to Intel
 
 # Install your application
 
-Install it **[WHERE?]**
+Copy your application to `/assets/presentation/`.
 
 Put startup command in `start-presentation.sh`
+
+Put stop/kill command in `stop-presentation.sh`
 
 Configure it in Openbox config

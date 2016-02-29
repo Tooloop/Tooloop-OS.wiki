@@ -32,10 +32,10 @@ Download and use [Debian Jessie netinst for amd64](https://www.debian.org/distri
 
 When asked, set up 4 partitions:
 
-    #1  primary  10.0 GB  ext4  /
-    #5  logical   8.0 GB  swap  swap
-    #6  logical  20.0 GB  ext4  /home
-    #6  logical  76.0 GB  ext4  /assets
+    #1  primary  4.0 GB  ext4  /
+    #5  logical  8.0 GB  swap  swap
+    #6  logical  4.0 GB  ext4  /home
+    #6  logical    * GB  ext4  /assets
 
 In *Software selection* (tasksel) deselect everything.
 

@@ -42,10 +42,22 @@ However, it’s a Debian system so if you need additional stuff, it’s probably
 | [Augeas](http://augeas.net/) | Configuration editing tool        |
 
 
+# Memory and diskspace
+
+A naked *Tooloop OS* installation uses less then **80 Mb of RAM** and about **16 GB of
+disk space** for the system partitions. The rest is yours.
+
+
 # Assets volume
 
-- Volume mounted at `/assets`
-- Shared in the network
+You will find a volume mounted at `/assets`. That’s your space to put all your files.
+It comes with three folders
+
+    /assets/presentation/    # put your app here
+    /assets/data/            # put your images, videos, etc. here
+    /assets/screenshots/     # screenshots will be saved here
+
+The assets folder will be shared in the network.
 
 
 # Configuration
