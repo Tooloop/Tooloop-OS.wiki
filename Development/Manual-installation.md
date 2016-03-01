@@ -2,16 +2,18 @@ This guide describes step by step what the automatic installer does for you.
 If you want to fiddle with the setup or simply are curious about what happens under the hood, this is a good starting point.  
 After doing all these steps in sequence, you will end up with the same system as if installed from an ISO.
 
+--------------------------------------------------------------------------------
+
 **Contents**
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
 
-- [Debian installer](#debian-installer)
+- [Debian installr](#debian-installr)
 - [Install additional Packages](#install-additional-packages)
 - [Post install](#post-install)
 	- [Add tooloop to sudo group](#add-tooloop-to-sudo-group)
 	- [Allow shutdown commands for everyone](#allow-shutdown-commands-for-everyone)
 	- [Auto login](#auto-login)
-	- [Make the assets partition readable for the tooloop user](#make-the-assets-partition-readable-for-the-tooloop-user)
+	- [Make the /assets partition readable for the tooloop user](#make-the-assets-partition-readable-for-the-tooloop-user)
 	- [Silent boot](#silent-boot)
 	- [Enable non-free and contrib packages](#enable-non-free-and-contrib-packages)
 	- [Openbox and session configuration](#openbox-and-session-configuration)
@@ -25,8 +27,9 @@ After doing all these steps in sequence, you will end up with the same system as
 
 <!-- /TOC -->
 
+--------------------------------------------------------------------------------
 
-# Debian installer
+# Debian installr
 
 Download and use [Debian Jessie netinst for amd64](https://www.debian.org/distrib/netinst).
 

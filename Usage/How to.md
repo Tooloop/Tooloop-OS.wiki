@@ -46,3 +46,26 @@ There's a bunch of aliases for your convenience. Use them on the local machine o
 | `Super + Alt + 4 | Selected window or rectangle |
 
 Theres more…
+
+
+# Install apps and frameworks
+
+## Openframeworks
+
+
+## Processing
+
+Download Processing for Linux 64-bit
+
+    wget –no-check-certificate http://download.processing.org/processing-3.0.2-linux64.tgz
+
+Obviously check the version of the download first. Here’s the [Processing download page](https://processing.org/download/?processing).
+
+
+## Kivy
+
+Please Follow [the Kivy installation for Debian](https://kivy.org/docs/installation/installation-linux.html#debian-jessie-or-newer).
+
+Run your application, e.g.
+
+    python /assets/presentation/your-application/main.py

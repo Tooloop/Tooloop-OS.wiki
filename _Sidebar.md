@@ -4,10 +4,10 @@
   - [Roadmap](roadmap)
   - [Future ideas](future-ideas)
 - Usage
-  - [Hardware requirements](hardware-requirements)
   - [Installation](installation)
   - [Getting started](getting-started)
   - [How to](how-to)
+  - [Hardware requirements](hardware-requirements)
   - [Troubleshooting](troubleshooting)
 - Development
   - [Manual installation](manual-installation)

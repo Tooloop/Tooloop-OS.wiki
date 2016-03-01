@@ -1,16 +1,21 @@
-**Contents**  
+--------------------------------------------------------------------------------
+
+**Contents**
+
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
 
-- [Change default root password](#change-default-root-password)
+- [Change default passwords](#change-default-passwords)
 - [Configure network](#configure-network)
 - [Install graphics drivers](#install-graphics-drivers)
 - [Install your application](#install-your-application)
 
 <!-- /TOC -->
 
+--------------------------------------------------------------------------------
+
 Here is the somewhat manual process to get your presentation up and running.
 
-# Change default root password
+# Change default passwords
 
 ```
 how to for root
