@@ -42,7 +42,7 @@ In *Software selection* (tasksel) deselect everything.
 
 # Install additional Packages
 
-apt-get update && apt-get install --no-install-recommends ssh sudo xorg x11-xserver-utils openbox obmenu obconf compton x11vnc pulseaudio unclutter git unzip make gcc
+apt-get update && apt-get install --no-install-recommends ssh sudo xorg x11-xserver-utils openbox obmenu obconf compton x11vnc pulseaudio unclutter scrot git sudo unzip make gcc augeas-doc augeas-lenses augeas-tools
 
 
 
@@ -121,13 +121,19 @@ Get the config files from GitHub
 
 Copy these files
 
-| File / folder              | Location                      |
-|:---------------------------|:------------------------------|
-| files/openbox-config/*     | /home/tooloop/.config/openbox |
-| files/openbox-theme/*      | /usr/share/themes             |
-| files/openbox-menu-icons/* | /home/tooloop/.config/icons/* |
-| files/bash-config/bashrc   | /home/tooloop/.bashrc         |
+| File / folder               | Location                      |
+|:----------------------------|:------------------------------|
+| files/bash-config/bashrc    | /home/tooloop/.bashrc         |
+| files/openbox-theme/*       | /usr/share/themes             |
+| files/openbox-config/*      | /home/tooloop/.config/openbox |
+| files/openbox-menu-icons/*  | /home/tooloop/.config/icons/* |
+| files/start-presentation.sh | /assets/presentation/         |
+| files/stop-presentation.sh  | /assets/presentation/         |
 
+
+Chown everything in /home/tooloop to the tooloop user
+
+		chown -R tooloop:tooloop /home/tooloop
 
 
 ---------------------------------------------------------------------

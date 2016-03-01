@@ -11,27 +11,30 @@ On the build machine, install simple-cdd  and Git
 
 As root
 
-        apt-get install xorriso simple-cdd git
+    apt-get install xorriso simple-cdd git
 
 Clone the repository to somewhere on your hard drive.  
 As user
 
-    mkdir ~/tooloop-os
-    git clone https://github.com/vollstock/Tooloop-OS.git ~/tooloop-os
+    git clone https://github.com/vollstock/Tooloop-OS.git
+    cd ~/Tooloop-OS
 
 Check the fastest Debian mirror (optional).  
 As root
 
     netselect-apt
 
-Whatever the outcome, put that value in `profiles/tooloop.conf`.
+Note the resulting mirror and build a basic CD
 
-Build the ISO
+    build-simple-cdd --debian-mirror "THE_MIRROR_FROM_ABOVE"
 
-    cd ~/tooloop-os
+Also note the mirror in `profiles/tooloop.conf`.
+
+Finally build the Tooloop profiled ISO
+
     build-simple-cdd --profiles tooloop
 
-If everything goes well, after some minutes, you're going to have a ready ISO in `~/tooloop-os/images`.
+If everything goes well, after some minutes, you're going to have a ready ISO in `~/Tooloop-OS/images`.
 
 
 # Customizing
