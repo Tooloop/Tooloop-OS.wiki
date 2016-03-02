@@ -17,9 +17,11 @@ Here is the somewhat manual process to get your presentation up and running.
 
 # Change default passwords
 
+The default password for both, the root user and the tooloop user is `tooloop`. Please change that in a production system to somethin more secure!
+
 ```
-how to for root
-how to for tooloop
+how to change for root
+how to change for tooloop
 ```
 
 

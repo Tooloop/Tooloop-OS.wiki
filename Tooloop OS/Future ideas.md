@@ -1,4 +1,7 @@
-- Share assets folder in the network.
+- automate the installation of Openframeworks, Kivy and Processing
+  - first supply some scripts on the `/assets` drive
+  - maybe we can do that in the OS installer, using optional profiles
+- Share assets folder in the network (SMB, AFP, FTP)
 - Clever mounting of internal and external drive (external SATA or CFAST)
 - Watchdog for the application
 - Check [this guide](http://thepcspy.com/read/building-a-kiosk-computer-ubuntu-1404-chrome/) for some different methods (especially security)
