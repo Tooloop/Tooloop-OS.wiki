@@ -29,7 +29,7 @@ After doing all these steps in sequence, you will end up with the same system as
 
 --------------------------------------------------------------------------------
 
-# Debian installr
+# Debian installer
 
 Download and use [Debian Jessie netinst for amd64](https://www.debian.org/distrib/netinst).
 
@@ -84,7 +84,7 @@ mkdir /etc/systemd/system/getty\@tty1.service.d
 cat /etc/systemd/system/getty\@tty1.service.d/autologin.conf <<'EOF'
 [Service]
 ExecStart=
-ExecStart=/sbin/agetty --autologin "tooloop" %I
+ExecStart=/sbin/agetty --skip-login --noissue --autologin "tooloop" %I
 EOF
 ```
 
@@ -99,14 +99,32 @@ augtool<<EOF
 set /files/ets/default/grub/GRUB_DEFAULT 0
 set /files/ets/default/grub/GRUB_TIMEOUT 0
 set /files/ets/default/grub/GRUB_DISTRIBUTOR "lsb_release -i -s 2> /dev/null || echo Debian"
-set /files/ets/default/grub/GRUB_CMDLINE_LINUX_DEFAULT quiet
 set /files/ets/default/grub/GRUB_CMDLINE_LINUX "console=tty12"
+set /files/ets/default/grub/GRUB_CMDLINE_LINUX_DEFAULT "quiet loglevel=3 vga=current"
 save
 EOF
 ```
 Update GRUB2
 
     update-grub2
+
+Clear the Debian warranty message
+
+    rm /etc/motd
+
+Get rid of the last login message
+
+    touch /home/tooloop/.hushlogin
+
+## Change SSH port for security
+
+```
+augtool<<EOF
+set /files/etc/ssh/sshd_config/Port 10022
+save
+EOF
+```
+
 
 ## Enable non-free and contrib packages
 
@@ -137,6 +155,96 @@ Copy these files
 Chown everything in /home/tooloop to the tooloop user
 
 		chown -R tooloop:tooloop /home/tooloop
+
+
+
+
+# Install apps and frameworks
+
+
+## Openframeworks
+
+Install dependencies
+
+    sudo apt-get install \
+    freeglut3 \
+    libasound2 \
+    libxmu6 \
+    libxxf86vm1 \
+    g++ \
+    libgl1-mesa-glx \
+    libglu1-mesa \
+    libraw1394-11 \
+    libudev1 \
+    libdrm2 \
+    libglew1.10 \
+    libopenal1 \
+    libsndfile1 \
+    libfreeimage3 \
+    libcairo2 \
+    libfreetype6 \
+    libssl1.0.0 \
+    libpulse0 \
+    libusb-1.0-0 \
+    libgtk-3-0 \
+    libopencv-core2.4 \
+    libegl1-mesa \
+    libgles1-mesa \
+    libgles2-mesa \
+    libassimp3 \
+    librtaudio5 \
+    libboost-filesystem1.55.0
+
+Install GStreamer
+
+    sudo apt-get install \
+    libgstreamer1.0 \
+    libgstreamer-plugins-base1.0 \
+    gstreamer1.0-libav \
+    gstreamer1.0-pulseaudio \
+    gstreamer1.0-x \
+    gstreamer1.0-plugins-bad \
+    gstreamer1.0-alsa \
+    gstreamer1.0-plugins-base \
+    gstreamer1.0-plugins-good
+
+Copy your app (i.e. the `bin/` folder of your openframeworks project) over to `/assets/presentation/YOUR_PROJECT`.
+
+Run your application, e.g.
+
+    /assets/presentation/YOUR_PROJECT/your-application
+
+
+## Processing
+
+Download Processing for Linux 64-bit
+
+    wget -–no-check-certificate http://download.processing.org/processing-3.0.2-linux64.tgz
+
+Obviously check the version of the download first. Here’s the [Processing download page](https://processing.org/download/?processing).
+
+Unpack the downloaded package to the `/assets` drive
+
+    tar xvzf processing-3.0.2-linux64.tgz
+    mv processing-3.0.2 /assets/presentation
+
+Run your application, e.g.
+
+    /assets/presentation/processing-3.0.2/processing-java --sketch=/assets/presentation/processing-3.0.2/modes/java/examples/Demos/Graphics/Planets --present
+
+
+## Kivy
+
+Follow [the Kivy installation for Debian](https://kivy.org/docs/installation/installation-linux.html#debian-jessie-or-newer).
+
+Kivy will install it’s examples to `/usr/share/kivy-examples`.  
+If you want those in the `/assets` drive, simply copy them over
+
+    mv /usr/share/kivy-examples /assets/presentation
+
+Run your application, e.g.
+
+    python /assets/presentation/kivy-examples/demo/showcase/main.py
 
 
 ---------------------------------------------------------------------

@@ -8,10 +8,7 @@
 - [VNC](#vnc)
 - [Aliases](#aliases)
 - [Shortcuts](#shortcuts)
-- [Install apps and frameworks](#install-apps-and-frameworks)
-	- [Openframeworks](#openframeworks)
-	- [Processing](#processing)
-	- [Kivy](#kivy)
+- [Poor man’s application watchdog](#poor-mans-application-watchdog)
 
 <!-- /TOC -->
 
@@ -19,9 +16,9 @@
 
 # SSH
 
-By default the SSH server is running so you can access your Tooloop Box remotely from the command line:
+By default the SSH server is running on port 10022 for security reasons so you can access your Tooloop Box remotely from the command line:
 
-    ssh tooloop@<IP-OF-YOUR-BOX>
+    ssh tooloop@<IP-OF-YOUR-BOX> -p 10022
 
 Windows users might want to install [PuTTY](http://www.putty.org/).
 
@@ -66,88 +63,38 @@ There's a bunch of aliases for your convenience. Use them on the local machine o
 
 Theres more…
 
+# Poor man’s application watchdog
 
-# Install apps and frameworks
+Create a script, that will check how man instances of your presentation application are running.  
+The following example script will start the presentation if it isn't there. It will also kill one instance of it if there’s more than one running.
 
-## Openframeworks
+E.g. `/assets/scripts/presentation-watchdog.sh`
 
-Install dependencies
+```
+    #!/bin/bash
 
-    sudo apt-get install \
-    freeglut3 \
-    libasound2 \
-    libxmu6 \
-    libxxf86vm1 \
-    g++ \
-    libgl1-mesa-glx \
-    libglu1-mesa \
-    libraw1394-11 \
-    libudev1 \
-    libdrm2 \
-    libglew1.10 \
-    libopenal1 \
-    libsndfile1 \
-    libfreeimage3 \
-    libcairo2 \
-    libfreetype6 \
-    libssl1.0.0 \
-    libpulse0 \
-    libusb-1.0-0 \
-    libgtk-3-0 \
-    libopencv-core2.4 \
-    libegl1-mesa \
-    libgles1-mesa \
-    libgles2-mesa \
-    libassimp3 \
-    librtaudio5 \
-    libboost-filesystem1.55.0
+case $(pidof APPLICATION_NAME | wc -w) in
 
-Install GStreamer
+0)      echo "$(date) - Restarting presentation" >> /assets/logs/presentation.log
+        /assets/presentation/start-presentation.sh &
+        ;;
+1)      # all good
+        ;;
+*)      echo "$(date) - Too many dicks on the dancefloor, killing presentation" >> /assets/logs/presentation.log
+        kill $(pidof APPLICATION_NAME | awk '{print $1}')
+        ;;
+esac
+```
 
-    sudo apt-get install \
-    libgstreamer1.0 \
-    libgstreamer-plugins-base1.0 \
-    gstreamer1.0-libav \
-    gstreamer1.0-pulseaudio \
-    gstreamer1.0-x \
-    gstreamer1.0-plugins-bad \
-    gstreamer1.0-alsa \
-    gstreamer1.0-plugins-base \
-    gstreamer1.0-plugins-good
+Now you only have to set up a [cron](https://en.wikipedia.org/wiki/Cron) job so the script is automatically called periodically.
 
-Copy your app (i.e. the `bin/` folder of your openframeworks project) over to `/assets/presentation/YOUR_PROJECT`.
+Edit your crontab:
 
-Run your application, e.g.
+    crontab -e
 
-    /assets/presentation/YOUR_PROJECT/your-application
+This config will call your script once every minute:
 
-## Processing
+    # min hou dom mon dow   command
+      *   *   *   *   *     env DISPLAY=:0.0 sh /assets/scripts/presentation-watchdog.sh
 
-Download Processing for Linux 64-bit
-
-    wget -–no-check-certificate http://download.processing.org/processing-3.0.2-linux64.tgz
-
-Obviously check the version of the download first. Here’s the [Processing download page](https://processing.org/download/?processing).
-
-Unpack the downloaded package to the `/assets` drive
-
-    tar xvzf processing-3.0.2-linux64.tgz
-    mv processing-3.0.2 /assets/presentation
-
-Run your application, e.g.
-
-    /assets/presentation/processing-3.0.2/processing-java --sketch=/assets/presentation/processing-3.0.2/modes/java/examples/Demos/Graphics/Planets --present
-
-
-## Kivy
-
-Follow [the Kivy installation for Debian](https://kivy.org/docs/installation/installation-linux.html#debian-jessie-or-newer).
-
-Kivy will install it’s examples to `/usr/share/kivy-examples`.  
-If you want those in the `/assets` drive, simply copy them over
-
-    mv /usr/share/kivy-examples /assets/presentation
-
-Run your application, e.g.
-
-    python /assets/presentation/kivy-examples/demo/showcase/main.py
+*Hint:* You have to tell cron on which display if should start GUI applications. This is done by adding `env DISPLAY=:0.0` before the actual command.

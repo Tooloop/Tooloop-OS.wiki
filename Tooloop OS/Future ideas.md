@@ -4,7 +4,7 @@
 - Share assets folder in the network (SMB, AFP, FTP)
 - Clever mounting of internal and external drive (external SATA or CFAST)
 - Watchdog for the application
-- Check [this guide](http://thepcspy.com/read/building-a-kiosk-computer-ubuntu-1404-chrome/) for some different methods (especially security)
+- Use fail2ban to block brute force attacks on SSH? AT least we don’t use the standard port.
 - [Avahi](http://www.avahi.org/)
 - Check whether we can use stuff from [Steam OS](http://steamcommunity.com/groups/steamuniverse/discussions/1/648814395741989999/)
   - Xcompmgr
@@ -14,5 +14,3 @@
 - Disable ACPI in Kernel parameters?
 - Make the config tool the autostart app by default and include a “First steps” dialog so the user is guided through first configuration.
 - Maybe a simple markdown file as first steps greeter as long as there’s no config tool
-- How to call aliases in one SSH call like `ssh tooloop@tooloop-box tooloop-display-blink`?
-- Is .bashrc really the right place for `startx`? It's somewhat annoying using SSH.

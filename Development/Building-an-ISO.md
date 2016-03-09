@@ -28,11 +28,11 @@ Note the resulting mirror and build a basic CD
 
     build-simple-cdd --debian-mirror "THE_MIRROR_FROM_ABOVE"
 
-Also note the mirror in `profiles/tooloop.conf`.
+Also note the mirror in `profiles/Tooloop.conf`.
 
 Finally build the Tooloop profiled ISO
 
-    build-simple-cdd --profiles tooloop
+    build-simple-cdd --profiles Tooloop
 
 If everything goes well, after some minutes, you're going to have a ready ISO in `~/Tooloop-OS/images`.
 
