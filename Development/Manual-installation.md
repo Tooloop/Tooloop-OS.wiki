@@ -5,18 +5,24 @@ After doing all these steps in sequence, you will end up with the same system as
 --------------------------------------------------------------------------------
 
 **Contents**
+
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
 
-- [Debian installr](#debian-installr)
+- [Debian installer](#debian-installer)
 - [Install additional Packages](#install-additional-packages)
 - [Post install](#post-install)
 	- [Add tooloop to sudo group](#add-tooloop-to-sudo-group)
-	- [Allow shutdown commands for everyone](#allow-shutdown-commands-for-everyone)
+	- [Allow shutdown commands without a password](#allow-shutdown-commands-without-a-password)
 	- [Auto login](#auto-login)
 	- [Make the /assets partition readable for the tooloop user](#make-the-assets-partition-readable-for-the-tooloop-user)
 	- [Silent boot](#silent-boot)
+	- [Change SSH port for security](#change-ssh-port-for-security)
 	- [Enable non-free and contrib packages](#enable-non-free-and-contrib-packages)
 	- [Openbox and session configuration](#openbox-and-session-configuration)
+- [Install apps and frameworks](#install-apps-and-frameworks)
+	- [Openframeworks](#openframeworks)
+	- [Processing](#processing)
+	- [Kivy](#kivy)
 - [To Do](#to-do)
 	- [Graphics driver](#graphics-driver)
 		- [AMD Radeon](#amd-radeon)
@@ -59,7 +65,7 @@ Do everything as root
 
     adduser tooloop sudo
 
-## Allow shutdown commands for everyone
+## Allow shutdown commands without a password
 
 ```
 cat /etc/sudoers.d/tooloop-shutdown <<EOF

@@ -65,7 +65,7 @@ Theres more…
 
 # Poor man’s application watchdog
 
-Create a script, that will check how man instances of your presentation application are running.  
+Create a script, that will check how many instances of your presentation application are running.  
 The following example script will start the presentation if it isn't there. It will also kill one instance of it if there’s more than one running.
 
 E.g. `/assets/scripts/presentation-watchdog.sh`

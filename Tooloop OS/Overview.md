@@ -1,12 +1,13 @@
 
 --------------------------------------------------------------------------------
 **Contents**
+
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
 
 - [What packages are installed?](#what-packages-are-installed)
+- [Memory and diskspace](#memory-and-diskspace)
 - [Assets volume](#assets-volume)
 - [Configuration](#configuration)
-- [Remote access and monitoring](#remote-access-and-monitoring)
 
 <!-- /TOC -->
 
@@ -59,18 +60,13 @@ It comes with three folders
     /assets/presentation/    # put your app here
     /assets/data/            # put your images, videos, etc. here
     /assets/screenshots/     # screenshots will be saved here
+    /assets/logs/            # log files
 
 The assets folder will be shared in the network.
 
 
 # Configuration
 
-The plan is to add two implement two config utilities that will enable you to configure *Tooloop Boxes* remotely, using a web interface. [Here is the concept doc for these](onfiguration-utilities).
+The plan is to add to implement two config utilities that will enable you to configure *Tooloop Boxes* remotely, using a web interface. [Here is the concept doc for these](onfiguration-utilities).
 
-For now, please follow these [manual steps to get started](getting-started).
-
-
-# Remote access and monitoring
-
-- SSH
-- VNC
+For now, please follow these [manual steps to get started](getting-started) and have a look at the [how tos](how-to).
