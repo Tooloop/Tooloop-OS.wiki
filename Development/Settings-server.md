@@ -1,12 +1,8 @@
-*– This is a conecept document, nothing here is implemented –*
+*– This is a conecept document, not much is implemented –*
 
-# Tooloop OS Config Tool
+# Tooloop OS settings server
 
-Software/Daemon on each Tooloop Box/OS to configure the player and system.
-
-![](https://github.com/vollstock/Tooloop-OS/wiki/images/concept_settings_system.png)
-
-![](https://github.com/vollstock/Tooloop-OS/wiki/images/concept_settings_network.png)
+Software/Daemon on each Tooloop Box to configure the system.
 
 **Features**
 
@@ -29,6 +25,14 @@ Software/Daemon on each Tooloop Box/OS to configure the player and system.
     - Playback control
     - Log files
     - Configuration
+
+## UI
+
+![](https://github.com/vollstock/Tooloop-OS/wiki/images/concept_settings_dashboard.png)
+![](https://github.com/vollstock/Tooloop-OS/wiki/images/concept_settings_presentation.png)
+![](https://github.com/vollstock/Tooloop-OS/wiki/images/concept_settings_network.png)
+![](https://github.com/vollstock/Tooloop-OS/wiki/images/concept_settings_services.png)
+![](https://github.com/vollstock/Tooloop-OS/wiki/images/concept_settings_system.png)
 
 
 
