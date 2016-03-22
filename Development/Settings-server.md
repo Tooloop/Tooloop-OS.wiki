@@ -6,32 +6,22 @@ Software/Daemon on each Tooloop Box to configure the system.
 
 **Features**
 
-- Web interface for control of the unit through a browser over the network ([Mongoose?](https://github.com/cesanta/mongoose))
-- Simple [wrapper app](https://wiki.gnome.org/Projects/WebKitGtk/ProgrammingGuide/Tutorial) so we can use that same website as a local settings app
-- Network API to be controlled by a Tooloop Management Server
-- Configuration options
-  - Change root password
-  - Network settings
-  - VNC (on/off, password)
-  - SSH (on/off)
-  - Media distribution (asset sync, rsync)
-  - Zero-configuration networking (Avahi)
-  - Shutdown, reset
-  - Choose autostart programs (and open box config for it)
-- Control Plug-ins (?)
-  - ATI CCC
-  - Nvidia settings
-  - Your custom application, e.g.
-    - Playback control
-    - Log files
-    - Configuration
+- Web interface to control/configure the unit using a browser either locally or from remote ([Mongoose?](https://github.com/cesanta/mongoose))
+- REST API to be controlled by a [Tooloop Management Server](#tooloop-management-server)
+- Control Plug-in for custom application, e.g.
+  - Playback control
+  - Configuration
 
 ## UI
 
 ![](https://github.com/vollstock/Tooloop-OS/wiki/images/concept_settings_dashboard.png)
+
 ![](https://github.com/vollstock/Tooloop-OS/wiki/images/concept_settings_presentation.png)
+
 ![](https://github.com/vollstock/Tooloop-OS/wiki/images/concept_settings_network.png)
+
 ![](https://github.com/vollstock/Tooloop-OS/wiki/images/concept_settings_services.png)
+
 ![](https://github.com/vollstock/Tooloop-OS/wiki/images/concept_settings_system.png)
 
 
