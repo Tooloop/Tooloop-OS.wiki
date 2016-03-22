@@ -30,38 +30,37 @@ The VNC server is *not* running by default. You can turn it on, using the alias 
 
 # Aliases
 
-There's a bunch of aliases for your convenience. Use them on the local machine or remotely via SSH.
+There's a bunch of aliases for your convenience in the terminal. Use them on the local machine or remotely via SSH.
 
-| Shortcut                     | Description                                            |
-|:-----------------------------|:-------------------------------------------------------|
-| `tooloop-presentation-start` | Calls `/assets/presentation/start-presentation.sh`     |
-| `tooloop-presentation-stop`  | Calls `/assets/presentation/stop-presentation.sh`      |
-| `tooloop-presentation-reset` | Calls stop and start script                            |
-| `tooloop-display-off`        | Turns the display off                                  |
-| `tooloop-display-standby`    | Turns the display to standby                           |
-| `tooloop-display-on`         | Turns the display on                                   |
-| `tooloop-display-blink`      | Makes the desktop background flash                     |
-| `tooloop-vnc-on`             | Starts the VNC server                                  |
-| `tooloop-vnc-off`            | Stops the VNC server                                   |
-| `tooloop-settings`           | *does nothing as there is no settings app, yet*        |
-| `tooloop-screenshot`         | Takes a screenshot of the whole display                |
-| `tooloop-screenshot-select`  | Takes a screenshot of the selected window or rectangle |
+| Shortcut                     | Description                                        |
+|:-----------------------------|:---------------------------------------------------|
+| `tooloop-presentation-start` | Calls `/assets/presentation/start-presentation.sh` |
+| `tooloop-presentation-stop`  | Calls `/assets/presentation/stop-presentation.sh`  |
+| `tooloop-presentation-reset` | Calls stop and start script                        |
+| `tooloop-display-off`        | Turns the display off                              |
+| `tooloop-display-standby`    | Turns the display to standby                       |
+| `tooloop-display-on`         | Turns the display on                               |
+| `tooloop-display-blink`      | Makes the desktop background flash                 |
+| `tooloop-vnc-on`             | Starts the VNC server                              |
+| `tooloop-vnc-off`            | Stops the VNC server                               |
+| `tooloop-settings`           | *does nothing as there is no settings app, yet*    |
+| `tooloop-screenshot`         | Takes a screenshot of the whole display            |
+
 
 # Shortcuts
 
-| Shortcut         | Description                  |
-|:-----------------|:-----------------------------|
-| **Helpers**      |                              |
-| `Super + t`      | Opens a Terminal             |
-| `Super + c`      | Opens a clock                |
-| **Windows**      |                              |
-| `Super + w`      | Close window                 |
-| `Super + Esc`    | Send to background           |
-| **Screenshots**  |                              |
-| `Super + Alt + 3 | Whole display                |
-| `Super + Alt + 4 | Selected window or rectangle |
+| Shortcut         | Description               |
+|:-----------------|:--------------------------|
+| **Helpers**      |                           |
+| `Super + t`      | Opens a Terminal          |
+| `Super + c`      | Opens a clock             |
+| `Super + s`      | Opens the system settings |
+| **Windows**      |                           |
+| `Super + w`      | Close window              |
+| `Super + Esc`    | Send to background        |
+| **Screenshots**  |                           |
+| `Super + Alt + 3 | Whole display             |
 
-Theres more…
 
 # Poor man’s application watchdog
 

@@ -12,4 +12,4 @@
 - Development
   - [Manual installation](manual-installation)
   - [Building a (custom) installation ISO](building-an-iso)
-  - [Configuration utilities](configuration-utilities)
+  - [Settings server](settings-server)

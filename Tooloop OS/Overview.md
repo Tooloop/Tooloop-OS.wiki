@@ -34,16 +34,17 @@ However, it’s a Debian system so if you need additional stuff, it’s probably
 
 **Helper tools**
 
-| Package                      | Description                       |
-|:-----------------------------|:----------------------------------|
-| x11-xserver-utils            | X11 utilities                     |
-| git                          | Git client                        |
-| unzip                        | De-archiver for .zip files        |
-| make                         | Utility for directing compilation |
-| gcc                          | GNU C compiler                    |
-| obconf                       | Openbox configuration GUI         |
-| obmenu                       | Openbox menu configurator         |
-| [Augeas](http://augeas.net/) | Configuration editing tool        |
+| Package                                           | Description                                        |
+|:--------------------------------------------------|:---------------------------------------------------|
+| x11-xserver-utils                                 | X11 utilities                                      |
+| git                                               | Git client                                         |
+| unzip                                             | De-archiver for .zip files                         |
+| make                                              | Utility for directing compilation                  |
+| gcc                                               | GNU C compiler                                     |
+| obconf                                            | Openbox configuration GUI                          |
+| obmenu                                            | Openbox menu configurator                          |
+| [Augeas](http://augeas.net/)                      | Configuration editing tool                         |
+| [xombrero](https://github.com/conformal/xombrero) | Minimalist web browser, also used for settings app |
 
 
 # Memory and diskspace
@@ -54,8 +55,8 @@ disk space** for the system partitions. The rest is yours.
 
 # Assets volume
 
-You will find a volume mounted at `/assets`. That’s your space to put all your files.
-It comes with three folders
+You will find a volume mounted at `/assets`. That’s the space to put all your files.
+It comes with four folders
 
     /assets/presentation/    # put your app here
     /assets/data/            # put your images, videos, etc. here
@@ -67,6 +68,6 @@ The assets folder will be shared in the network.
 
 # Configuration
 
-The plan is to add to implement two config utilities that will enable you to configure *Tooloop Boxes* remotely, using a web interface. [Here is the concept doc for these](onfiguration-utilities).
+The plan is to add to implement two config utilities that will enable you to configure *Tooloop Boxes* remotely, using a web interface. [Here is the concept doc for these](settings-server).
 
 For now, please follow these [manual steps to get started](getting-started) and have a look at the [how tos](how-to).
