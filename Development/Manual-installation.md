@@ -20,10 +20,6 @@ After doing all these steps in sequence, you will end up with the same system as
 	- [Enable non-free and contrib packages](#enable-non-free-and-contrib-packages)
 	- [Openbox and session configuration](#openbox-and-session-configuration)
 - [To Do](#to-do)
-	- [Graphics driver](#graphics-driver)
-		- [AMD Radeon](#amd-radeon)
-		- [Nvidia](#nvidia)
-		- [Intel](#intel)
 	- [Compton](#compton)
 	- [x11vnc](#x11vnc)
 
