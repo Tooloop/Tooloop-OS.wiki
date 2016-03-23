@@ -26,10 +26,15 @@ Here is the somewhat manual process to get your presentation up and running.
 
 The default password for both, the root user and the tooloop user is `tooloop`. Please change that in a production system to something more secure!
 
-```
-how to change for root
-how to change for tooloop
-```
+Open a Terminal on the Tooloop Box by pressing `Super + t` or login via SSH.
+
+Change the root password
+
+    sudo passwd
+
+Change the password for the tooloop user
+
+    passwd
 
 
 # Configure network
