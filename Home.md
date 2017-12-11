@@ -6,4 +6,4 @@
 
 Many ideas for *Tooloop OS* are based on [this article](http://openframeworks.cc/ofBook/chapters/installation_up_4evr_linux.html) in the openframeworks book on keeping a linux installation up forever. However *Tooloop OS* tries to take the aproach one step further. It defines conventions for apps made for it and a set of [standardized hardware](hardware).
 
-[[images/easy.svg]]
+[[images/easy.png]]
