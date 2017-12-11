@@ -7,9 +7,9 @@
   - [Installation](installation)
   - [Getting started](getting-started)
   - [How to](how-to)
+- Hardware 
   - [Hardware requirements](hardware-requirements)
-  - [Troubleshooting](troubleshooting)
-- Development
-  - [Manual installation](manual-installation)
-  - [Building a (custom) installation ISO](building-an-iso)
-  - [Settings server](settings-server)
+  - [Tooloop Box S](tooloop-box-s)
+  - [Tooloop Box M](tooloop-box-m)
+  - [Tooloop Rack M](tooloop-rack-m)
+  - [Tooloop Rack XL](tooloop-rack-l)

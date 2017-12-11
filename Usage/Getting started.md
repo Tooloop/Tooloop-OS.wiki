@@ -2,54 +2,36 @@
 
 **Contents**
 
-<!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
+<!-- MarkdownTOC -->
 
-- [Change default passwords](#change-default-passwords)
-- [Configure network](#configure-network)
-- [Install graphics drivers](#install-graphics-drivers)
-	- [ATI](#ati)
-	- [Nvidia](#nvidia)
-	- [Intel](#intel)
+- [The desktop](#the-desktop)
+- [The assets drive](#the-assets-drive)
+- [Optional stuff](#optional-stuff)
+    - [ATI](#ati)
+    - [Nvidia](#nvidia)
+    - [Intel](#intel)
 - [Install frameworks](#install-frameworks)
-	- [Openframeworks](#openframeworks)
-	- [Processing](#processing)
-	- [Kivy](#kivy)
+    - [Openframeworks](#openframeworks)
+    - [Processing](#processing)
+    - [Kivy](#kivy)
 - [Install your application](#install-your-application)
+- [Assets volume](#assets-volume)
+- [Tooloop Settings Server](#tooloop-settings-server)
 
-<!-- /TOC -->
+<!-- /MarkdownTOC -->
 
 --------------------------------------------------------------------------------
 
-Here is the somewhat manual process to get your presentation up and running.
+<a name="the-desktop"></a>
+# The desktop
 
-# Change default passwords
+<a name="the-assets-drive"></a>
+# The assets drive
 
-The default password for both, the root user and the tooloop user is `tooloop`. Please change that in a production system to something more secure!
+<a name="optional-stuff"></a>
+# Optional stuff
 
-Open a Terminal on the Tooloop Box by pressing `Super + t` or login via SSH.
-
-Change the root password
-
-    sudo passwd
-
-Change the password for the tooloop user
-
-    passwd
-
-
-# Configure network
-
-```
-how to setup DHCP
-how to get your IP
-```
-
-```
-how to manual IP
-```
-
-# Install graphics drivers
-
+<a name="ati"></a>
 ## ATI
 
 Download the driver, and unzip it
@@ -67,12 +49,14 @@ Create initial xorg config using it
 
     aticonfig --initial
 
+<a name="nvidia"></a>
 ## Nvidia
 
 ```
 how to Nvidia
 ```
 
+<a name="intel"></a>
 ## Intel
 
 ```
@@ -80,9 +64,11 @@ how to Intel
 ```
 
 
+<a name="install-frameworks"></a>
 # Install frameworks
 
 
+<a name="openframeworks"></a>
 ## Openframeworks
 
 Install dependencies
@@ -116,18 +102,37 @@ Install dependencies
     librtaudio5 \
     libboost-filesystem1.55.0
 
-Install GStreamer
+Install GStreamer (Debian)
 
     sudo apt-get install \
     libgstreamer1.0 \
     libgstreamer-plugins-base1.0 \
+    gstreamer1.0 \
     gstreamer1.0-libav \
     gstreamer1.0-pulseaudio \
     gstreamer1.0-x \
     gstreamer1.0-plugins-bad \
     gstreamer1.0-alsa \
     gstreamer1.0-plugins-base \
-    gstreamer1.0-plugins-good
+    gstreamer1.0-plugins-good \
+    gstreamer1.0-rtsp
+
+Install Gstreamer (Ubuntu))
+
+    sudo apt-get install \
+    libgstreamer1.0-0 \
+    libgstreamer-plugins-base1.0-0 \
+    gstreamer1.0 \
+    gstreamer1.0-libav \
+    gstreamer1.0-pulseaudio \
+    gstreamer1.0-x \
+    gstreamer1.0-plugins-base \
+    gstreamer1.0-plugins-good \
+    gstreamer1.0-plugins-bad \
+    gstreamer1.0-plugins-ugly \
+    gstreamer1.0-alsa \
+    libgstrtspserver-1.0-0
+
 
 Copy your app (i.e. the `bin/` folder of your openframeworks project) over to `/assets/presentation/YOUR_PROJECT`.
 
@@ -136,6 +141,7 @@ Run your application, e.g.
     /assets/presentation/YOUR_PROJECT/your-application
 
 
+<a name="processing"></a>
 ## Processing
 
 Download Processing for Linux 64-bit
@@ -154,6 +160,7 @@ Run your application, e.g.
     /assets/presentation/processing-3.0.2/processing-java --sketch=/assets/presentation/processing-3.0.2/modes/java/examples/Demos/Graphics/Planets --present
 
 
+<a name="kivy"></a>
 ## Kivy
 
 Follow [the Kivy installation for Debian](https://kivy.org/docs/installation/installation-linux.html#debian-jessie-or-newer).
@@ -169,6 +176,7 @@ Run your application, e.g.
 
 
 
+<a name="install-your-application"></a>
 # Install your application
 
 Copy your application to `/assets/presentation/`.
@@ -178,3 +186,20 @@ Put startup command in `start-presentation.sh`
 Put stop/kill command in `stop-presentation.sh`
 
 Configure it in Openbox config `~/.config/openbox/rc.xml`
+
+
+<a name="assets-volume"></a>
+# Assets volume
+
+You will find a volume mounted at `/assets`. That’s the space to put all your files.
+It comes with four folders
+
+    /assets/presentation/    # put your app here
+    /assets/data/            # put your images, videos, etc. here
+    /assets/screenshots/     # screenshots will be saved here
+    /assets/logs/            # log files
+    /assets/apps/            # app bundles that are locally available to install
+
+
+<a name="tooloop-settings-server"></a>
+# Tooloop Settings Server
