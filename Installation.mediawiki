@@ -1,4 +1,5 @@
 # Base system install medium
+[[images/easy.png]]
 
 Download the latest [long-term support version of Ubuntu Server](https://www.ubuntu.com/download/server).
 
@@ -9,13 +10,13 @@ Now boot from your USB drive. You probably will have to set this up in you BIOS.
 # Installing the base system
 
 Choose a language for the install process  
-[[images/010-install-language.png]]
+[[https://raw.githubusercontent.com/wiki/vollstock/Tooloop-OS/images/010-install-language.png]]
 
 ## Base system
 
 Press F4 and select “Install a minimal system” from the Modes menu.  
 Then select “Install Ubuntu Server with HWE kernel” from the main menu.  
-[[images/installation/020-minimal-system.png]]
+[[https://raw.githubusercontent.com/wiki/vollstock/Tooloop-OS/images/installation/020-minimal-system.png]]
 
 ## Language
 
