@@ -9,7 +9,7 @@ Now boot from your USB drive. You probably will have to set this up in you BIOS.
 # Installing the base system
 
 Choose a language for the install process  
-[[images/installation/010-install-language.png]]
+[[images/010-install-language.png]]
 
 ## Base system
 
