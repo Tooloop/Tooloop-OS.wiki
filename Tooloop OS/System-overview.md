@@ -19,27 +19,36 @@ However, it’s a Debian system so if you need additional stuff, it’s probably
 
 **System features**
 
-| Package                                                             | Description                              |
-|:--------------------------------------------------------------------|:-----------------------------------------|
-| [Xorg](http://www.x.org/wiki/)                                      | X window system                          |
-| [Openbox](http://openbox.org/wiki/Main_Page)                        | lightweight, configurable window manager |
-| [Compton](https://github.com/chjj/compton)                          | OpenGL based compositor to enable vsync  |
-| OpenSSH                                                             | Remote access (command line)             |
-| [x11vnc](http://www.karlrunge.com/x11vnc/)                          | Remote access (visual)                   |
-| [PulseAudio](https://www.freedesktop.org/wiki/Software/PulseAudio/) | Linux sound system                       |
-| unclutter                                                           | hides the mouse cursor                   |
+| Package                                                               | Description                                |
+| :-------------------------------------------------------------------- | :----------------------------------------- |
+| [Xorg](http://www.x.org/wiki/)                                        | X window system                            |
+| [Openbox](http://openbox.org/wiki/Main_Page)                          | Lightweight, configurable window manager   |
+| [OpenSSH](http://www.openssh.com/)                                    | Remote access (command line)               |
+| [x11vnc](http://www.karlrunge.com/x11vnc/)                            | Remote access (visual)                     |
+| [PulseAudio](https://www.freedesktop.org/wiki/Software/PulseAudio/)   | Linux sound system                         |
+| [unclutter](https://sourceforge.net/projects/unclutter/)              | Hides the mouse cursor                     |
+| scrot                                                                 | Screenshot tool                                           |
 
 
 **Helper tools**
 
-| Package                                           | Description                                        |
-|:--------------------------------------------------|:---------------------------------------------------|
-| x11-xserver-utils                                 | X11 utilities                                      |
-| git                                               | Git client                                         |
-| unzip                                             | De-archiver for .zip files                         |
-| make                                              | Utility for directing compilation                  |
-| gcc                                               | GNU C compiler                                     |
-| obconf                                            | Openbox configuration GUI                          |
-| obmenu                                            | Openbox menu configurator                          |
-| [Augeas](http://augeas.net/)                      | Configuration editing tool                         |
-| [xombrero](https://github.com/conformal/xombrero) | Minimalist web browser, also used for settings app |
+| Package                                                                 | Description                                                  |
+| :--------------------------------------------------                     | :---------------------------------------------------         |
+| x11-xserver-utils                                                       | X11 utilities                                                |
+| git                                                                     | Git client                                                   |
+| unzip                                                                   | De-archiver for .zip files                                   |
+| make                                                                    | Utility for directing compilation                            |
+| gcc                                                                     | GNU C compiler                                               |
+| obconf                                                                  | Openbox configuration GUI                                    |
+| obmenu                                                                  | Openbox menu configurator                                    |
+| [Augeas](http://augeas.net/)                                            | Configuration editing tool                                   |
+| [Firefox](https://www.mozilla.org/firefox/)                             | Good old, trusted web browser, also used to display settings |
+| [pavucontrol](https://freedesktop.org/software/pulseaudio/pavucontrol/) | PulseAudio Volume Control                                    |
+| curl                                                                    |                                                              |
+| htop                                                                    |                                                              |
+| vainfo                                                                  |                                                              |
+| bash-completion                                                         | Auto complete commands in the terminal.                      |
+| nano                                                                    | Sweet text editor. Nobody in their right mind would want vi. |
+
+
+

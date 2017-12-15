@@ -4,7 +4,6 @@
 
 <!-- MarkdownTOC withLinks:1 -->
 
-- [Default user and password](#default-user-and-password)
 - [SSH](#ssh)
 - [VNC](#vnc)
 - [Aliases](#aliases)
@@ -15,19 +14,6 @@
 <!-- /MarkdownTOC -->
 
 --------------------------------------------------------------------------------
-
-<a name="default-user-and-password"></a>
-# Default user and password
-
-| User    | password |
-| :------ | :------- |
-| tooloop | tooloop  |
-
-You should probably change that!
-Simply type this command in the console
-
-    passwd
-
 
 <a name="ssh"></a>
 # SSH
@@ -146,3 +132,5 @@ Add the new mode
 And set it the same way as above
 
     xrandr --output DisplayPort-0 --mode 3840x2160_30.00
+
+Note that setting the resolution is not permanent. You will probably want to add the line to `~/.config/openbox/autostart`.

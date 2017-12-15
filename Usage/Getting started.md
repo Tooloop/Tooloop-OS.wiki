@@ -144,21 +144,11 @@ Run your application, e.g.
 <a name="processing"></a>
 ## Processing
 
-Download Processing for Linux 64-bit
-
-    wget -–no-check-certificate http://download.processing.org/processing-3.0.2-linux64.tgz
-
-Obviously check the version of the download first. Here’s the [Processing download page](https://processing.org/download/?processing).
-
-Unpack the downloaded package to the `/assets` drive
-
-    tar xvzf processing-3.0.2-linux64.tgz
-    mv processing-3.0.2 /assets/presentation
-
 Run your application, e.g.
 
-    /assets/presentation/processing-3.0.2/processing-java --sketch=/assets/presentation/processing-3.0.2/modes/java/examples/Demos/Graphics/Planets --present
+    /assets/presentation/processing-x.x.x/processing-java --sketch=/assets/presentation/processing-3.0.2/modes/java/examples/Demos/Graphics/Planets --present
 
+Obviously you'll have to change the processgin version in the example.
 
 <a name="kivy"></a>
 ## Kivy
