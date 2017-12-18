@@ -32,7 +32,7 @@ Now click into the background. This will open the only thing, the desktop has fo
 
 That’s pretty much it. Remember, Tooloop OS is meant to get out of the way of your app.
 
-There’s some [aliases](how-to#aliases) and [showrtcuts](how-to#shortcuts) if you’re curious.
+There’s some [aliases](how-to#aliases) and [shortcuts](how-to#shortcuts) if you’re curious.
 
 
 <a name="the-assets-drive"></a>
