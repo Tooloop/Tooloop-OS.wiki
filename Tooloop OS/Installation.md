@@ -31,7 +31,7 @@ Now boot from your USB drive. You probably will have to set this up in you BIOS.
 
 Choose a language for the install process.
 
-[[images/010-install-language.png]]
+[[images/installation/010-install-language.png]]
 
 Press F4 and select “Install a minimal system” from the Modes menu.  
 Then select “Install Ubuntu Server with HWE kernel” from the main menu.
