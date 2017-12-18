@@ -36,39 +36,39 @@ Choose a language for the install process.
 Press F4 and select “Install a minimal system” from the Modes menu.  
 Then select “Install Ubuntu Server with HWE kernel” from the main menu.
 
-[[images/installation/020-minimal-system.png]]
+[[/images/installation/020-minimal-system.png]]
 
 <a name="language"></a>
 ## Language
 
 Choose language timezone, locale keyboard layout to your liking. It won't have any real effect on your system. It’s just the language you will see in the console.
 
-[[images/installation/030-system-language.png]]  
-[[images/installation/040-location.png]]  
-[[images/installation/050-locale.png]]  
-[[images/installation/060-keyboard.png]]  
+[[/images/installation/030-system-language.png]]  
+[[/images/installation/040-location.png]]  
+[[/images/installation/050-locale.png]]  
+[[/images/installation/060-keyboard.png]]  
 
 <a name="hostname-and-user"></a>
 ## Hostname and user
 
 Enter a hostname.
 
-[[images/installation/070-hostname.png]]
+[[/images/installation/070-hostname.png]]
 
 Name the default user “tooloop”.
 
-[[images/installation/080-user.png]]
+[[/images/installation/080-user.png]]
 
 Don't encrypt the home directory.
 
-[[images/installation/090-encryption.png]]
+[[/images/installation/090-encryption.png]]
 
 <a name="partitions"></a>
 ## Partitions
 
 Select “manual” paritioning.
 
-[[images/installation/100-manual-partitioning.png]]
+[[/images/installation/100-manual-partitioning.png]]
 
 Create partitions in the “Free space” on your harddrive following this scheme:
 
@@ -83,28 +83,28 @@ If your wondering about the small size of my assets drive in the screenshot – 
 
 Finish partitioning and write changes to disk.
 
-[[images/installation/110-partitions.png]]
+[[/images/installation/110-partitions.png]]
 
 <a name="proxy"></a>
 ## Proxy
 
 Leave this blank (unless you have an IT guy to tell you otherwise).
 
-[[images/installation/120-proxy.png]]
+[[/images/installation/120-proxy.png]]
 
 <a name="auto-updates"></a>
 ## Auto updates
 
 We don't want anything that’s not in our control.
 
-[[images/installation/130-updates.png]]
+[[/images/installation/130-updates.png]]
 
 <a name="software-selection"></a>
 ## Software selection
 
 Select only “OpenSSH server”.
 
-[[images/installation/140-software.png]]
+[[/images/installation/140-software.png]]
 
 This way we can log into our box over SSH right after the first reboot.
 
@@ -113,12 +113,12 @@ This way we can log into our box over SSH right after the first reboot.
 
 Yes to GRUB.
 
-[[images/installation/150-grub.png]]
+[[/images/installation/150-grub.png]]
 
 <a name="reboot"></a>
 ## Reboot
 
-[[images/installation/160-reboot.png]]
+[[/images/installation/160-reboot.png]]
 
 
 <a name="install-tooloop-os"></a>
