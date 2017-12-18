@@ -9,6 +9,7 @@
 - [Aliases](#aliases)
 - [Shortcuts](#shortcuts)
 - [Poor man’s application watchdog](#poor-man%E2%80%99s-application-watchdog)
+- [Application service](#application-service)
 - [Set display resolution](#set-display-resolution)
 
 <!-- /MarkdownTOC -->
@@ -103,6 +104,46 @@ This config will call your script once every minute:
       *   *   *   *   *     env DISPLAY=:0.0 sh /assets/scripts/presentation-watchdog.sh
 
 *Hint:* You have to tell cron on which display if should start GUI applications. This is done by adding `env DISPLAY=:0.0` before the actual command.
+
+<a name="application-service"></a>
+# Application service
+
+You can create a [systemd](https://freedesktop.org/wiki/Software/systemd/) service for your application and let it care about restarting in case of an error.
+[Read all about creating service units files here](https://www.freedesktop.org/software/systemd/man/systemd.service.html).
+
+Create a new file for your app
+
+    nano /usr/lib/systemd/system/<YOUR-APP>.service
+
+Now copy these lines in there
+    
+    [Unit]
+    Description=YOUR APP DESCRIPTION
+    After=network.target
+    
+    [Service]
+    Environment=DISPLAY=:0
+    Environment=XAUTHORITY=/home/tooloop/.Xauthority
+    ExecStart=<YOUR_APPLICATION>
+    Restart=on-failure
+    
+    [Install]
+    WantedBy=graphical.target
+
+Enable and start the service
+
+    systemctl enable <YOUR-APP>
+    systemctl start <YOUR-APP>
+
+Now change the start and sto scripts accordingly
+
+/assets/presentation/start-presentation.sh
+
+    systemctl start <YOUR-APP>
+
+/assets/presentation/stop-presentation.sh
+
+    systemctl stop <YOUR-APP>
 
 
 <a name="set-display-resolution"></a>

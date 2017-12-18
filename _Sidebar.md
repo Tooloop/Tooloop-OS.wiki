@@ -1,15 +1,9 @@
 - Tooloop OS
-  - [Overview](overview)
+  - [Installation](installation)
+  - [System overview](system-overview)
   - [FAQ](faq)
   - [Roadmap](roadmap)
-  - [Future ideas](future-ideas)
 - Usage
-  - [Installation](installation)
   - [Getting started](getting-started)
   - [How to](how-to)
-- Hardware 
-  - [Hardware requirements](hardware-requirements)
-  - [Tooloop Box S](tooloop-box-s)
-  - [Tooloop Box M](tooloop-box-m)
-  - [Tooloop Rack M](tooloop-rack-m)
-  - [Tooloop Rack XL](tooloop-rack-l)
+- [Hardware](hardware)

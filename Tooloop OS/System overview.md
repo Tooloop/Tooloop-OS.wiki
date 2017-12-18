@@ -1,4 +1,5 @@
 
+
 --------------------------------------------------------------------------------
 **Contents**
 
@@ -49,6 +50,5 @@ However, it’s a Debian system so if you need additional stuff, it’s probably
 | vainfo                                                                  |                                                              |
 | bash-completion                                                         | Auto complete commands in the terminal.                      |
 | nano                                                                    | Sweet text editor. Nobody in their right mind would want vi. |
-
 
 
