@@ -114,20 +114,22 @@ This config will call your script once every minute:
 You can create a [systemd](https://freedesktop.org/wiki/Software/systemd/) service for your application and let it care about restarting in case of an error.
 [Read all about creating service units files here](https://www.freedesktop.org/software/systemd/man/systemd.service.html).
 
-Create a new file for your app
+**Using this method, you will need to put your password when starting or stopping the app.** It’s fine, though in the settings server as it’s running privileged, anyway.
 
-    nano /usr/lib/systemd/system/<YOUR-APP>.service
+Create a new unit description file for your app
+
+    sudo nano /usr/lib/systemd/system/<YOUR-APP>.service
 
 Now copy these lines in there
     
     [Unit]
-    Description=YOUR APP DESCRIPTION
+    Description=YOUR APP DESCRIPTION, WHATEVER
     After=network.target
     
     [Service]
     Environment=DISPLAY=:0
     Environment=XAUTHORITY=/home/tooloop/.Xauthority
-    ExecStart=<YOUR_APPLICATION>
+    ExecStart=/assets/presentation/<YOUR_APPLICATION>
     Restart=on-failure
     
     [Install]
@@ -135,18 +137,18 @@ Now copy these lines in there
 
 Enable and start the service
 
-    systemctl enable <YOUR-APP>
-    systemctl start <YOUR-APP>
+    sudo systemctl enable <YOUR-APP>
+    sudo systemctl start <YOUR-APP>
 
-Now change the start and sto scripts accordingly
+Now change the start and stop scripts accordingly
 
 /assets/presentation/start-presentation.sh
 
-    systemctl start <YOUR-APP>
+    sudo systemctl start <YOUR-APP>
 
 /assets/presentation/stop-presentation.sh
 
-    systemctl stop <YOUR-APP>
+    sudo systemctl stop <YOUR-APP>
 
 
 <a name="set-display-resolution"></a>
