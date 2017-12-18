@@ -24,7 +24,7 @@ Yup, that’s all of it :-)
 
 [[images/desktop.png]]
 
-There is however one more thing. Move your mouse, trust me, it’s there. A tool called [unclutter](https://sourceforge.net/projects/unclutter/) will hide while not used.
+There is however one more thing. Move your mouse, trust me, it’s there. A tool called [unclutter](https://sourceforge.net/projects/unclutter/) will hide the cursor while not used.
 
 Now click into the background. This will open the only thing, the desktop has for you, the menu.
 
