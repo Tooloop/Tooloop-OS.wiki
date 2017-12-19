@@ -122,13 +122,14 @@ Now copy these lines in there
     
     [Unit]
     Description=YOUR APP DESCRIPTION
-    After=network.target
+    After=getty@tty1.service
     
     [Service]
     Environment=DISPLAY=:0
     Environment=XAUTHORITY=/home/tooloop/.Xauthority
     ExecStart=<YOUR_APPLICATION>
     Restart=on-failure
+    TimeoutStopSec=1
     
     [Install]
     WantedBy=graphical.target
@@ -138,7 +139,7 @@ Enable and start the service
     systemctl enable <YOUR-APP>
     systemctl start <YOUR-APP>
 
-Now change the start and sto scripts accordingly
+Now change the start and stop scripts accordingly
 
 /assets/presentation/start-presentation.sh
 
@@ -147,6 +148,12 @@ Now change the start and sto scripts accordingly
 /assets/presentation/stop-presentation.sh
 
     systemctl stop <YOUR-APP>
+
+Now that systemd is taking care of starting your application service, you should remove or comment the call to the start script in `~/.config/openbox/autostart`:
+
+    […]
+    # sh /assets/presentation/start-presentation.sh &
+    […]
 
 
 <a name="set-display-resolution"></a>
