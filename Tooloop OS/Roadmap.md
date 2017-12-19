@@ -1,4 +1,4 @@
-# 0.9
+# [0.9](https://github.com/vollstock/Tooloop-OS/projects/2)
 
 Make the system ready and reach out to friends and communities to get feedback.
 
@@ -8,7 +8,7 @@ Make the system ready and reach out to friends and communities to get feedback.
 - First version of the [Settings server](https://github.com/vollstock/Tooloop-Settings-Server)
 
 
-# 1.0
+# [1.0](https://github.com/vollstock/Tooloop-OS/projects/3)
 
 First release.  
 
