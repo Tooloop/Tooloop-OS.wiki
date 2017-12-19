@@ -1,17 +1,21 @@
-# Requirements
+<!-- MarkdownTOC -->
 
-This is supposed to be a community maintained list of boxes that are known to work properly with Tooloop OS. It can grow from here but I would like it to have provide option for these configurations:
+- [Requirements](#requirements)
+- [Box system](#box-system)
+- [Shoppig lists](#shoppig-lists)
+    - [Tooloop Box S](#tooloop-box-s)
+    - [Tooloop Box M](#tooloop-box-m)
+    - [Tooloop Rack M](#tooloop-rack-m)
+    - [Tooloop Rack L](#tooloop-rack-l)
+    - [Tooloop Rack XL](#tooloop-rack-xl)
 
-| Box             | Description                                                                                            | Price         |
-| :-              | :-                                                                                                     | -:            |
-| Tooloop Box S   | Small and darn cheap. Some SOC like an Odroid or Raspberry Pi                                          | 35 – 50 €     |
-| Tooloop Box M   | A real good computer, still cheap-ish. An industrial ITX box with no extra graphics card. Maybe a NUC. | 100 – 400 €   |
-| Tooloop Rack S  | 1 oor 2 units of rack space. Optional graphics card.                                                   | 500 – 1200 €  |
-| Tooloop Rack M  | 1 oor 2 units of rack space. Optional graphics card.                                                   | 500 – 1200 €  |
-| Tooloop Rack XL | The [BFG9000](http://doom.wikia.com/wiki/BFG9000) of Tooloop boxes. 4 U chassis, big graphics card.    | 1200 – 2000 € |
-
+<!-- /MarkdownTOC -->
 
 All boxes should meet these requirements or at least have a very good reason not to. It’s a wishlist of the perfect media server.
+This is supposed to be a community maintained list of boxes that are known to work properly with Tooloop OS. 
+
+<a name="requirements"></a>
+# Requirements
 
 * **Rack-mountable**
     A computer belongs in rack. Only very rarerly there's a reason to put it elsewhere. It’s safe there and it’s easy to reach and maintain.
@@ -26,25 +30,47 @@ All boxes should meet these requirements or at least have a very good reason not
 * **BIOS**
     * Silent boot
     * WoL
-# Tooloop Rack M
 
 
+<a name="box-system"></a>
+# Box system
 
-# Tooloop Rack S
+|                              Box S                              |                             Box M                             |                              Rack M                              |                       Rack L                      |                                  Rack XL                                  |
+|-----------------------------------------------------------------|---------------------------------------------------------------|------------------------------------------------------------------|---------------------------------------------------|---------------------------------------------------------------------------|
+| [[/images/box-s.png]]                                           | [[/images/box-m.png]]                                         | [[/images/rack-m.png]]                                           | [[/images/rack-l.png]]                            | [[/images/rack-xl.png]]                                                   |
+| Super small and darn cheap, like an e.g. Odroid or Raspberry Pi | Cheap-ish. An industrial ITX box with no extra graphics card. | This has similar specs as Box M but in a rack, where it belongs. | Serious CPU and GPU power. 2 U space for cooling. | The [BFG9000](http://doom.wikia.com/wiki/BFG9000) of media servers. Lot’s |
+| SOC                                                             | Mini ITX or NUC                                               | Mini ITX or µATX                                                 | µATX                                              | µATX                                                                      |
+| Quad Core 1.2GHz                                                |                                                               | 6th or 7th gen. Intel Core i5 or i7                              | 6th or 7th gen. Intel Core i5 or i7               | 6th or 7th gen. Intel Core i5 or i7                                       |
+| On-chip graphics                                                | Onboard graphics                                              | Onboard graphics                                                 | Firepro or Quadro card                            | Firepro or Quadro card                                                    |
+| 1 GB Ram                                                        | 4 GB Ram                                                      | 4 GB Ram                                                         | 8 GB Ram                                          | 16 GB Ram                                                                 |
+| 35 – 50 €                                                       | 100 – 400 €                                                   | 600 – 1200 €                                                     | 500 – 1300 €                                      | 1400 – 2000 €                                                             |
+| [Shopping list](#box-s)                                         | [Shopping list](#box-m)                                       | [Shopping list](#rack-s)                                         | [Shopping list](#rack-m)                          | [Shopping list](#rack-xl)                                                 |
+|                                                                 |                                                               |                                                                  |                                                   |                                                                           |
+
+
+<a name="shoppig-lists"></a>
+# Shoppig lists
+
+<a name="tooloop-box-s"></a>
+## Tooloop Box S
+
+<a name="tooloop-box-m"></a>
+## Tooloop Box M
+
+<a name="tooloop-rack-m"></a>
+## Tooloop Rack M
 
 |    Part   |                           Description                            |     Price     |
 |-----------|------------------------------------------------------------------|---------------|
 | Chassis   | 1 U Rackmount chassis, dust filters, good cooling (for the size) | ≈ 200 €       |
-| Mainboard | Fujitsu D3441-S                                                  | ≈ 200 €       |
+| Mainboard | Fujitsu D3313-S                                                  | ≈ 200 €       |
 | CPU       | e.g. Intel Core i5-7500T                                         | ≈ 200 €       |
 | Cooler    | Dynatron K2                                                      | ≈ 42 €        |
 | Ram       | 8 GB                                                             | ≈ 80 €        |
 | HDD       | 256 GB SSD                                                       | ≈ 130 €       |
 
-**≈ 850 €**
-
-
-# Tooloop Rack M
+<a name="tooloop-rack-l"></a>
+## Tooloop Rack L
 
 |    Part   |                           Description                            |     Price     |
 |-----------|------------------------------------------------------------------|---------------|
@@ -56,10 +82,8 @@ All boxes should meet these requirements or at least have a very good reason not
 | Ram       | 8 GB                                                             | ≈ 80 €        |
 | HDD       | 256 GB SSD                                                       | ≈ 130 €       |
 
-**≈ 1200 – 1300 €**
-
-
-# Tooloop Rack XL
+<a name="tooloop-rack-xl"></a>
+## Tooloop Rack XL
 
 |    Part   |                    Description                    |     Price     |
 |-----------|---------------------------------------------------|---------------|
@@ -70,5 +94,3 @@ All boxes should meet these requirements or at least have a very good reason not
 | GPU       | e.g. ATI FirePro W5100 or Nvidia Quadro P2000     | ≈ 360 – 450 € |
 | Ram       | 16 GB                                             | ≈ 160 €       |
 | HDD       | 256 GB SSD                                        | ≈ 130 €       |
-
-**≈ 1400 – 1500 €**
