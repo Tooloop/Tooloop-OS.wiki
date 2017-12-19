@@ -43,7 +43,7 @@ However, it’s a Debian system so if you need additional stuff, it’s probably
 | obconf                                                                  | Openbox configuration GUI                                                             |
 | obmenu                                                                  | Openbox menu configurator                                                             |
 | [Augeas](http://augeas.net/)                                            | Configuration editing tool                                                            |
-| [Firefox](https://www.mozilla.org/firefox/)                             | Good old, trusted web browser, also used to display settings                          |
+| [Chromium](https://www.chromium.org/Home)                               | Web browser, also used to display settings                                            |
 | [pavucontrol](https://freedesktop.org/software/pulseaudio/pavucontrol/) | PulseAudio Volume Control                                                             |
 | curl                                                                    | curl  is  a  tool  to  transfer data from or to a server                              |
 | htop                                                                    | A nice process viewer for the terminal                                                |
