@@ -50,4 +50,5 @@ However, it’s a Debian system so if you need additional stuff, it’s probably
 | vainfo                                                                  | Displays information about the VA API driver                                          |
 | bash-completion                                                         | Auto complete commands in the terminal                                                |
 | nano                                                                    | Sweet text editor. [Nobody in their right mind would want vim](https://xkcd.com/378/) |
+| psmisc                                                                  | System utilities                                                                      |
 
