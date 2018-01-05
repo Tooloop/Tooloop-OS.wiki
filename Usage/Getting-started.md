@@ -20,17 +20,18 @@
 <a name="the-desktop"></a>
 # The desktop
 
-Yup, that’s all of it :-)
+The screenshot shows the Tooloop OS desktop in all it’s glory. Yup, that’s all of it :-)  
+By the way, this is also a screenshot of the boot process.
 
 [[/images/desktop.png]]
 
-There is however one more thing. Move your mouse, trust me, it’s there. A tool called [unclutter](https://sourceforge.net/projects/unclutter/) will hide the cursor while not used.
+There is however one more thing. Move your mouse, trust me, it’s there. A tool called [unclutter](https://sourceforge.net/projects/unclutter/) hides the cursor while not used.
 
 Now click into the background. This will open the only thing, the desktop has for you, the menu.
 
 [[/images/right-click-menu.png]]
 
-That’s pretty much it. Remember, Tooloop OS is meant to get out of the way of your app.
+That’s pretty much it. Remember, *Tooloop OS* is meant to get out of the way.
 
 There’s some [terminal commands](how-to#terminal-commands) and [shortcuts](how-to#shortcuts) if you’re curious.
 
