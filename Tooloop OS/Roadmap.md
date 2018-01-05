@@ -14,7 +14,9 @@ First release.
 
 - Implementing things learned from feedback.
 - Get Graphics card installation right (maybe include drivers)
-- Settings server should also be in a good state
+- Settings server should be in a good state
+- Hardware should be defined and available
+- Make a shiny project website
 
 ----------------------------
 
