@@ -5,13 +5,13 @@
 <!-- MarkdownTOC -->
 
 - [The desktop](#the-desktop)
-- [The assets drive](#the-assets-drive)
+- [Tooloop Settings Server](#tooloop-settings-server)
 - [Install optional stuff](#install-optional-stuff)
+- [Copying files](#copying-files)
+- [Develop your own app](#develop-your-own-app)
     - [Openframeworks](#openframeworks)
     - [Processing](#processing)
     - [Kivy](#kivy)
-- [Install your application](#install-your-application)
-- [Tooloop Settings Server](#tooloop-settings-server)
 
 <!-- /MarkdownTOC -->
 
@@ -34,19 +34,10 @@ That’s pretty much it. Remember, Tooloop OS is meant to get out of the way of 
 
 There’s some [terminal commands](how-to#terminal-commands) and [shortcuts](how-to#shortcuts) if you’re curious.
 
+<a name="tooloop-settings-server"></a>
+# Tooloop Settings Server
 
-<a name="the-assets-drive"></a>
-# The assets drive
-
-You will find a volume mounted at `/assets`. That’s the space to put all your files.
-It contains five folders:
-
-    /assets/presentation/    # put your app here
-    /assets/data/            # put your images, videos, etc. here
-    /assets/screenshots/     # screenshots will be saved here
-    /assets/logs/            # log files, well if your app saves ’em here
-    /assets/apps/            # app bundles that are locally available to install through the settings server
-
+TODO
 
 <a name="install-optional-stuff"></a>
 # Install optional stuff
@@ -60,6 +51,42 @@ You will be asked for your password.
 
 [[/images/install-stuff.png]]
 
+
+<a name="copying-files"></a>
+# Copying files
+
+TODO: mention SFTP
+
+You will find a volume mounted at `/assets`. That’s the space to put all your files.
+It contains five folders:
+
+    /assets/presentation/    # put your app here
+    /assets/data/            # put your images, videos, etc. here
+    /assets/screenshots/     # screenshots will be saved here
+    /assets/logs/            # log files, well if your app saves ’em here
+    /assets/apps/            # app bundles that are locally available to install through the settings server
+
+
+<a name="develop-your-own-app"></a>
+# Develop your own app
+
+You want to develop an app of yourself – cool, that’s what *Tooloop* is for :-)
+Simply follow some conventions and it will behave as a first class citizen on *Tooloop OS*
+
+You application should live in `/assets/presentation/`.
+
+Tooloop OS uses two scripts to start, stop or restart the app.
+
+`/assets/presentation/start-presentation.sh`
+`/assets/presentation/stop-presentation.sh`
+
+Whatever command is needed to start or stop your app, put it in there.
+
+These scripts are called from
+
+- the desktop menu
+- the terminal aliases `tooloop-presentation-start` and `tooloop-presentation-stop`
+- the settings server
 
 <a name="openframeworks"></a>
 ## Openframeworks
@@ -97,27 +124,3 @@ Run your application, e.g.
 or
 
     python /assets/presentation/<YOUR_PROJECT>/<YOUR_APPLUCATION>.py
-
-
-<a name="install-your-application"></a>
-# Install your application
-
-You application should live in `/assets/presentation/`.  
-Copy it there using an SFTP application.
-
-Tooloop OS uses two scripts to start, stop or restart the app.
-
-`/assets/presentation/start-presentation.sh`
-`/assets/presentation/stop-presentation.sh`
-
-Whatever command is needed to start or stop your app, put it there.
-
-These scripts are called from
-
-- the desktop menu
-- the terminal aliases `tooloop-presentation-start` and `tooloop-presentation-stop`
-- the settings server
-
-
-<a name="tooloop-settings-server"></a>
-# Tooloop Settings Server
