@@ -132,7 +132,7 @@ Now get the Tooloop OS files and run the installer:
 
 After some minutes the system will automatically reboot into you new and shiny Tooloop OS.
 
-If your're curious what the install does, [it’s here](https://github.com/vollstock/Tooloop-OS/blob/master/install-tooloop-os.sh).
+If your're curious what the installer does, [it’s here](https://github.com/vollstock/Tooloop-OS/blob/master/install-tooloop-os.sh).
 
 Yay, You're done!  
 [Enjoy the first steps on your Tooloop Box](getting-started).
