@@ -37,11 +37,11 @@ There’s some [terminal commands](how-to#terminal-commands) and [shortcuts](how
 <a name="tooloop-settings-server"></a>
 # Tooloop Settings Server
 
-It’s the settings app of Tooloop OS and as such can be used to easily manage and canfigure your machine.
+It’s the settings app of Tooloop OS and as such can be used to easily manage and configure your machine.
 
 [[/images/settings-server.png]]
 
-It’s called a server, because it’s a also web application. YOu can open it in a browser on any machine in the network. It also has an extensive REST API so it can be integrated in other tools (think managing many boxes) in the future.
+It’s called a server, because it’s a also web application. You can open it in a browser on any machine in the network. It also has an extensive REST API so it can be integrated in other tools (think managing many boxes) in the future.
 
 You can open it
 
@@ -50,6 +50,8 @@ You can open it
 - by typing the IP address of your box in a browser on another machine
 
 It’s still lacking documentation but it provides some cool features and it also has a plugin interface so you can add controls for you own app right into the settings server.
+
+Have a look at its’ [GitHub repo](https://github.com/vollstock/Tooloop-Settings-Server).
 
 
 <a name="install-optional-stuff"></a>
