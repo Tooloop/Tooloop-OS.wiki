@@ -12,7 +12,8 @@
 <!-- /MarkdownTOC -->
 
 All boxes should meet these requirements or at least have a very good reason not to. It’s a wishlist of the perfect media server.  
-This is supposed to be a community maintained list of boxes that are known to work properly with Tooloop OS so we don't have to think, we pick and order.  
+This is supposed to be a community maintained list of boxes that are known to work properly with Tooloop OS so we don't have to think – we pick and order.  
+
 Maybe we can find a vendor who will build “Tooloop certified” boxes to our specs some day :-)  
 
 <a name="requirements"></a>
@@ -23,8 +24,9 @@ Maybe we can find a vendor who will build “Tooloop certified” boxes to our s
 * **Longevity**
     Industrial and server grade components are built to last. They withstand high temperatures, run 24/7 and you can still purchase them in a year or two.
 * **Chassis**
-    * **Size** mostly don’t matter! Resist the urge of going small! Do you really, really need to? Small = hot.
+    * **Size** mostly doesn’t matter! Resist the urge of going small! Do you really, really need to? Small = hot.
     * **Cooling** does matter! Passive cooling is mostly not for us media people. Not if your app uses at least some computational power.
+    * **Silent** would be nice. In a museum, a showroom or in a theatre we want to be as silent as possible. Not on the expense of bad cooling, however.
     * **Dust filters** are the logic consequence of active cooling. If you can't provide dust filters in the chassis or rack, you will be back in half a year.
 * **SSD-Drive**
     They’re providing your videos and images much faster than spinning drives. Depending on the chassis, there’s options to mount tiny SSDs.
