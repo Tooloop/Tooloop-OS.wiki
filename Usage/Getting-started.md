@@ -22,13 +22,13 @@
 
 Yup, that’s all of it :-)
 
-[[images/desktop.png]]
+[[/images/desktop.png]]
 
 There is however one more thing. Move your mouse, trust me, it’s there. A tool called [unclutter](https://sourceforge.net/projects/unclutter/) will hide the cursor while not used.
 
 Now click into the background. This will open the only thing, the desktop has for you, the menu.
 
-[[images/right-click-menu.png]]
+[[/images/right-click-menu.png]]
 
 That’s pretty much it. Remember, Tooloop OS is meant to get out of the way of your app.
 
@@ -58,7 +58,7 @@ You can launch it either using the right click menu under _tools&rarr;Install st
 
 You will be asked for your password.
 
-[[images/install-stuff.png]]
+[[/images/install-stuff.png]]
 
 
 <a name="openframeworks"></a>
