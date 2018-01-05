@@ -126,7 +126,7 @@ Yes to GRUB.
 
 After the base system was installed, log into your Tooloop box. You either do it on the machine or via [SSH](how-to#ssh).
 
-Now get the Tooloop OS files an run the installer:
+Now get the Tooloop OS files and run the installer:
 
     sudo apt-get install -y git && git clone https://github.com/vollstock/Tooloop-OS.git && sudo Tooloop-OS/install-tooloop-os.sh
 
