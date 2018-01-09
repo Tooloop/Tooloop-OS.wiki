@@ -131,10 +131,9 @@ Now get the Tooloop OS files and run the installer:
     sudo apt-get install -y git && git clone https://github.com/vollstock/Tooloop-OS.git && sudo Tooloop-OS/install-tooloop-os.sh
 
 After some minutes the system will automatically reboot into you new and shiny Tooloop OS.
-
 If your're curious what the installer does, [it’s here](https://github.com/vollstock/Tooloop-OS/blob/master/install-tooloop-os.sh).
 
-Yay, You're done!  
+Yay, you're done!  
 [Enjoy the first steps on your Tooloop Box](getting-started).
 
 :-)
