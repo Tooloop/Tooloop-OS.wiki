@@ -37,3 +37,4 @@ This is a somewhat unorganized list of things to consider when planning ahead.
 - Kernal flags? SSD optimization? (check the [PC Engine dudes](https://github.com/ssinyagin/pcengines-apu-debian-cd))
 - Nice greeter app as autostart presentation; include a “First steps” dialog so the user is guided through first configuration.
 - Secure/harden the system ([Securing Debian Manual](https://www.debian.org/doc/manuals/securing-debian-howto/))
+- Hardware controller plugins for settings server (health status and control of displays, projectors, etc.)
