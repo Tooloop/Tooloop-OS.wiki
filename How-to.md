@@ -178,11 +178,11 @@ The output should look something like this
 
 Create a new mode from the modeline
 
-xrandr --newmode "3840x2160_30.00"  338.75  3840 4080 4488 5136  2160 2163 2168 2200 -hsync +vsync
+    xrandr --newmode "3840x2160_30.00"  338.75  3840 4080 4488 5136  2160 2163 2168 2200 -hsync +vsync
 
 Make the new mode available
 
-    sudo xrandr --addmode DisplayPort-0 3840x2160_30.00
+    xrandr --addmode DisplayPort-0 3840x2160_30.00
 
 And activate it the same way as above
 
